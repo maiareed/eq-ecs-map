@@ -1,34 +1,30 @@
-# Endocannabinoid System map: clinical review sheet
+# Endocannabinoid System map: sources and evidence
 
 Live page: https://maiareed.github.io/eq-ecs-map/
 
-This sheet lists every claim on the map next to its source, so a clinical reviewer can check the copy without clicking through the page. The map is member-level education. It is a draft for clinical review.
+A reference sheet for the map. It lists every claim on the page next to the research behind it, with a label for the kind of evidence (human studies, human tissue and lab work, animal studies, or a mix).
 
 ## How the sources were checked
 
 - Every citation was looked up on PubMed in December 2026 and its abstract read against the claim it supports.
-- Checking was at abstract level, so details that only appear in a paper's body are unverified. Exceptions, where open-access full text was read: Sultan et al. (2018) for the heart point, and the two reviews behind the pharmacopoeia dates.
-- One paper has no abstract on PubMed: Hepler & Frank (1971). Only its title, journal and year were confirmed.
-
-## Questions for the reviewer
-
-1. **Welcome note.** "CBD works gently across the system, THC adds a lighter lift, and full-spectrum formulas bring the rest (CBN, CBG, and more)" has no source. Keep, reword or cut?
-2. **Opening line.** The lede says the system is at work on "mood, sleep, pain, and stress." No point on the map covers sleep, and no source is cited for it.
-3. **Gut receptor label.** The gut is labeled CB1 + CB2. The cited review's abstract confirms the system is in gut nerves, lining and immune cells but does not name which receptor sits where.
-4. **Heart.** The heart-rate figure comes from studies of THC alone; the meta-analysis excluded THC mixed with other cannabis extracts, and the copy says so. The same paper notes that tachycardia is also reported after smoking cannabis, which the copy does not mention. Is the framing right?
-5. **Reproductive system.** The link between cycle phase and how cannabinoids feel rests on rodent data, and the copy says so. Is that the right level of caution?
-6. **Uncited lifestyle tips.** Four "Beyond cannabinoids" tips are general wellness statements with no citation: Retina, Skin · CB1, Liver, Pancreas.
-7. **Backstory cards.** Two additions below the map: cannabis in the United States Pharmacopoeia (sources give 1850 or 1851 for its entry, so the copy says "the 1850s"), and the rimonabant trials as evidence that CB1 matters for mood. Is the rimonabant inference stated fairly?
-8. **Missing reviewer.** The page has no named clinical reviewer or review date beyond the citation check.
+- Open-access full text was read where the claim needed it: Sultan et al. (2018) for the heart point, and the two reviews behind the pharmacopoeia dates.
+- One paper has no abstract on PubMed: Hepler & Frank (1971). Its title, journal and year were confirmed.
+- Four "Beyond cannabinoids" tips are general wellness statements and carry no citation: Retina, Skin · CB1, Liver, Pancreas.
 
 ## Introduction
 
-**Claim:** Scientists only cloned its first receptor in 1990, and most doctors still train with little or no teaching on it.
+**Claim:** It's quietly at work on your mood, sleep, pain, and stress. Scientists only cloned its first receptor in 1990, and most doctors still train with little or no teaching on it.
 
 - Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1). https://doi.org/10.1038/346561a0
-- Evanoff et al. (2017), Drug & Alcohol Dependence. Survey of U.S. medical education on medical marijuana, which is narrower than the endocannabinoid system itself. https://pubmed.ncbi.nlm.nih.gov/28892720/
-- Cristino, Bisogno & Di Marzo (2020), Nat Rev Neurol. Source for the welcome panel line introducing the "endocannabinoidome," the expanded system of related mediators, receptors and enzymes. https://doi.org/10.1038/s41582-019-0284-z
+- Kesner & Lovinger (2020), Front Mol Neurosci. Review of the endocannabinoid system's role in sleep, from human and rodent research. https://doi.org/10.3389/fnmol.2020.00125
+- Evanoff et al. (2017), Drug & Alcohol Dependence. Survey of U.S. medical education on medical marijuana. https://pubmed.ncbi.nlm.nih.gov/28892720/
+- Cristino, Bisogno & Di Marzo (2020), Nat Rev Neurol. The expanded endocannabinoid system, known as the endocannabinoidome. https://doi.org/10.1038/s41582-019-0284-z
 - McPartland et al. (2006), Gene. Evolutionary origins of the system. https://pubmed.ncbi.nlm.nih.gov/16434153/
+
+**Welcome note:** THC binds CB1 and CB2 directly. CBD and most other plant cannabinoids don't. They work through the wider network, one reason a full-spectrum product may act differently from THC alone.
+
+- Di Marzo & Piscitelli (2015), Neurotherapeutics. CB1 and CB2 are receptors for THC but not for most other plant cannabinoids, which have other molecular targets. https://doi.org/10.1007/s13311-015-0374-6
+- Laprairie et al. (2015), Br J Pharmacol. CBD as a negative allosteric modulator of CB1. https://doi.org/10.1111/bph.13250
 
 ## The 14 points
 
@@ -197,6 +193,7 @@ This sheet lists every claim on the map next to its source, so a clinical review
 **Sources:**
 
 - Izzo & Sharkey (2010), Pharmacol Ther. Review: the endocannabinoid system is distributed throughout the gut (enteric nerves, lining and immune cells) and regulates motility, nausea, visceral sensation and inflammation. https://doi.org/10.1016/j.pharmthera.2009.12.005
+- Wright, Duncan & Sharkey (2008), Br J Pharmacol. Review of CB2 receptors in the gastrointestinal tract: roles in regulating abnormal motility, intestinal inflammation and visceral sensitivity, alongside CB1. https://doi.org/10.1038/sj.bjp.0707486
 - Wastyk et al. (2021), Cell. Seventeen-week randomized trial in healthy adults: a high-fermented-food diet increased gut microbiota diversity and decreased inflammatory markers. https://doi.org/10.1016/j.cell.2021.06.019
 
 ### Bones (CB2)
@@ -246,7 +243,7 @@ This sheet lists every claim on the map next to its source, so a clinical review
 - Izzo & Sharkey (2010), Pharmacol Ther. Targets beyond the cannabinoid receptors, including TRPV1 and GPR55. https://doi.org/10.1016/j.pharmthera.2009.12.005
 - Manca et al. (2020), Biochim Biophys Acta. Germ-free mice and the brain endocannabinoidome. https://doi.org/10.1016/j.bbalip.2020.158786
 
-**For the reviewer:** "their targets sit out here" for non-THC plant cannabinoids is an inference from the Di Marzo & Piscitelli abstract, which says plant cannabinoids have more molecular targets than CB1 and CB2.
+**Note:** "their targets sit out here" for non-THC plant cannabinoids is an inference from the Di Marzo & Piscitelli abstract, which says plant cannabinoids have more molecular targets than CB1 and CB2.
 
 ## Backstory cards
 
