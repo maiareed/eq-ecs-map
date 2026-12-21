@@ -6,14 +6,12 @@
 <title>The Endocannabinoid System</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<!-- Nunito is Equilibria's real body font; Fraunces is the closest free stand-in for their
-     "Feature Deck" headline serif. Both yield to the genuine EQ fonts when embedded on-site. -->
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>
   /* set the theme before first paint so there's no flash */
   (function () {
     try {
-      var t = localStorage.getItem('eq-theme');
+      var t = localStorage.getItem('ecs-theme');
       if (t !== 'light' && t !== 'dark') {
         t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
@@ -22,11 +20,9 @@
   })();
 </script>
 <style>
-  /* Equilibria brand palette — pulled directly from the live myeq.com theme.
-     Gold #ab8c52 (primary accent) · Plum #75415d (badges) · warm creams · olive #868154
-     · star-gold #cc9d16. Charcoal #212121 primary button. */
+  /* Gold, plum, warm creams, olive */
   :root {
-    --bg: #f5f2ec;          /* EQ site cream — matches myeq.com background exactly */
+    --bg: #f5f2ec;          /* warm cream */
     --bg-panel: #fcfbf9;
     --body-stroke: rgba(33,28,25,0.40);
     --body-fill: rgba(33,28,25,0.022);
@@ -37,9 +33,6 @@
     --cb1: #75415d;   /* plum — brain & nerves */
     --cb2: #ab8c52;   /* gold — immune & body */
     --life: #7f7a48;  /* olive — lifestyle / beyond cannabinoids */
-    --star: #cc9d16;  /* EQ review-star gold */
-    --btn-bg: #212121;
-    --btn-text: #f7f4ef;
   }
 
   /* dark variables, shared by the manual toggle and the system-preference fallback */
@@ -55,9 +48,6 @@
     --cb1: #c98aaa;
     --cb2: #cdac6a;
     --life: #b3ac72;
-    --star: #e2bb4e;
-    --btn-bg: #f0ebe2;
-    --btn-text: #211a17;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
@@ -72,17 +62,13 @@
       --cb1: #c98aaa;
       --cb2: #cdac6a;
       --life: #b3ac72;
-      --star: #e2bb4e;
-      --btn-bg: #f0ebe2;
-      --btn-text: #211a17;
     }
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   html, body {
-    /* Cream background matches the EQ site. To embed transparently on myeq.com,
-       set `background: transparent` here and the page inherits the host background. */
+    /* To embed transparently, set `background: transparent` here. */
     background: var(--bg);
   }
 
@@ -380,7 +366,7 @@
     .sheet-backdrop { transition: none !important; }
   }
 
-  /* ---------- Body silhouette (Equilibria "Goddess" brand line art) ---------- */
+  /* ---------- Body silhouette ---------- */
 
   .cls-1 {
     fill: none;
@@ -662,7 +648,6 @@
     border-radius: 12px;
     background: color-mix(in srgb, var(--life) 8%, transparent);
     border: 1px solid color-mix(in srgb, var(--life) 20%, transparent);
-    margin-bottom: 22px;
   }
   .beyond .spark {
     color: var(--life);
@@ -679,144 +664,6 @@
     color: var(--life);
     margin-bottom: 4px;
   }
-
-  .shop {
-    border-radius: 12px;
-    border-left: 3px solid var(--accent);
-    background: color-mix(in srgb, var(--accent) 7%, transparent);
-    padding: 16px 18px;
-  }
-  .shop-label {
-    font-size: 10.5px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--accent);
-    margin-bottom: 9px;
-  }
-  .shop-body {
-    font-size: 13.5px;
-    line-height: 1.75;
-    color: var(--text-soft);
-    margin-bottom: 15px;
-  }
-  .shop-foot {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 11px;
-  }
-  .shop-tag {
-    font-size: 10.5px;
-    text-transform: uppercase;
-    letter-spacing: 0.09em;
-    color: var(--text-dim);
-  }
-
-  /* filled, high-affordance CTA — used in shop cards and the quiz prompts */
-  .cta-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 10px 18px;
-    border-radius: 999px;
-    background: var(--btn-bg);
-    color: var(--btn-text);
-    font-size: 11.5px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-weight: 600;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: filter 0.2s ease, transform 0.2s ease;
-  }
-  .cta-btn .arr { transition: transform 0.25s ease; }
-  .cta-btn:hover { filter: brightness(1.07); }
-  .cta-btn:hover .arr { transform: translateX(4px); }
-
-  /* ---------- Social proof bar ---------- */
-
-  .social {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 8px 18px;
-    margin: 46px auto 0;
-    padding: 11px 20px;
-    max-width: 560px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--bg-panel) 55%, transparent);
-    font-size: 12px;
-    color: var(--text-soft);
-    animation: riseIn 0.7s ease 0.18s both;
-  }
-  .social .stars { color: var(--star); letter-spacing: 0.06em; }
-  .social b { color: var(--text); font-weight: 600; }
-  .social .sep { color: var(--text-dim); }
-  @media (max-width: 520px) { .social .sep { display: none; } }
-
-  /* ---------- Closing quiz CTA band ---------- */
-
-  .closer {
-    margin: 44px auto 0;
-    max-width: 620px;
-    text-align: center;
-    padding: 30px 28px;
-    border-radius: 20px;
-    border: 1px solid var(--line);
-    background: color-mix(in srgb, var(--cb1) 6%, var(--bg-panel));
-    animation: riseIn 0.7s ease 0.3s both;
-  }
-  .closer h3 {
-    font-family: "Feature Deck", "Fraunces", Georgia, serif;
-    font-weight: normal;
-    font-size: 23px;
-    margin-bottom: 8px;
-  }
-  .closer p {
-    font-size: 13.5px;
-    color: var(--text-soft);
-    margin-bottom: 18px;
-    line-height: 1.65;
-  }
-  .closer .cta-btn { --accent: var(--cb1); }
-
-  /* quiz CTA inside the empty panel state */
-  .empty .cta-btn { --accent: var(--cb1); margin-top: 4px; }
-
-  /* small "read the guide" link inside a shop card */
-  .shop-guide {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    margin-top: 13px;
-    font-size: 12px;
-    color: var(--cb2);
-    text-decoration: none;
-    border-bottom: 1px solid color-mix(in srgb, var(--cb2) 35%, transparent);
-    padding-bottom: 1px;
-  }
-  .shop-guide .arr { transition: transform 0.25s ease; }
-  .shop-guide:hover { border-bottom-color: var(--cb2); }
-  .shop-guide:hover .arr { transform: translateX(3px); }
-
-  /* secondary Unwind link under the closing quiz CTA */
-  .closer-alt {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    margin-top: 16px;
-    font-size: 12.5px;
-    color: var(--text-soft);
-    text-decoration: none;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 2px;
-    transition: color 0.2s ease, border-color 0.2s ease;
-  }
-  .closer-alt:hover { color: var(--cb2); border-bottom-color: var(--cb2); }
-  .closer-alt .arr { transition: transform 0.25s ease; }
-  .closer-alt:hover .arr { transform: translateX(3px); }
 
   /* ---------- Compliance footer ---------- */
 
@@ -1040,22 +887,6 @@
 
   </div>
 
-  <div class="social">
-    <span><span class="stars">★★★★★</span> <b>4.6</b> average rating</span>
-    <span class="sep">·</span>
-    <span>Trusted by <b>500,000+ women</b></span>
-    <span class="sep">·</span>
-    <span>Clinically-guided, women-first</span>
-  </div>
-
-  <div class="closer">
-    <h3>Not sure where to start?</h3>
-    <p>Take the 2-minute quiz and we'll match you to the formulas built for your body — and your rhythm.</p>
-    <a class="cta-btn" href="https://shop.myeq.com/pages/the-reset-lab" target="_blank" rel="noopener">Find your formula <span class="arr">→</span></a>
-    <br>
-    <a class="closer-alt" href="https://shop.myeq.com/collections/shop-for-relaxing-unwinding" target="_blank" rel="noopener">Curious about low-dose THC? Explore Unwind <span class="arr">→</span></a>
-  </div>
-
   <p class="methodology">Rooted in peer-reviewed research — where you see <em>The science</em> on a point, tap to read the studies behind it.</p>
 
   <p class="disclaimer">For education only — this isn't medical advice. CBD, THC, and related products are not intended to diagnose, treat, cure, or prevent any disease, and these statements have not been evaluated by the Food and Drug Administration. Low-dose THC products are for adults 21+.</p>
@@ -1077,18 +908,16 @@
       type: "cb1",
       name: "Brain",
       sub: "Mood · Memory · Calm",
-      desc: "Your brain has more of these receptors than anywhere else in your body — packed into the areas that run your <em>mood, memory, and sense of calm</em>. THC fits them directly — that gentle lift is exactly what our low-dose Unwind line is built on. CBD works more softly, helping quiet the noise without the high.",
+      desc: "Your brain has more of these receptors than anywhere else in your body — packed into the areas that run your <em>mood, memory, and sense of calm</em>. THC fits them directly, which is where that gentle lift comes from. CBD works more softly, helping quiet the noise without the high.",
       life: { tag: "Beyond cannabinoids", body: "Your body makes its own version — anandamide, the “bliss molecule.” A real workout or a real laugh releases it for free." },
-      sources: [ { cite: "Herkenham et al. (1990), PNAS — CB1 receptor binding is densest in the brain regions that govern movement, memory, and emotion, and it tracks the effects cannabinoids produce.", href: "https://doi.org/10.1073/pnas.87.5.1932" } ],
-      shop: { text: "For everyday calm, our Calm & De-Stress formulas work right here, with these same pathways.", cta: "Shop Calm & De-Stress", href: "https://shop.myeq.com/collections/the-calm-and-destress-kit" }
+      sources: [ { cite: "Herkenham et al. (1990), PNAS — CB1 receptor binding is densest in the brain regions that govern movement, memory, and emotion, and it tracks the effects cannabinoids produce.", href: "https://doi.org/10.1073/pnas.87.5.1932" } ]
     },
     "retina": {
       type: "cb1",
       name: "Retina",
       sub: "The Eyes",
       desc: "Yes — even your eyes have cannabinoid receptors. They're involved in how you process light and manage the pressure inside the eye. It's why some of the earliest cannabis research looked at eye health.",
-      life: { tag: "Beyond cannabinoids", body: "Like the rest of you, your eyes run on a daily clock — steady daylight and real darkness keep the whole system in rhythm." },
-      shop: { text: "Your eyes are a small reminder of how far this system reaches. A simple daily routine helps support the whole network.", cta: "Shop daily essentials", href: "https://shop.myeq.com/collections/shop-now" }
+      life: { tag: "Beyond cannabinoids", body: "Like the rest of you, your eyes run on a daily clock — steady daylight and real darkness keep the whole system in rhythm." }
     },
     "heart": {
       type: "cb1",
@@ -1096,16 +925,14 @@
       sub: "Heart Rate · Stress Recovery",
       desc: "Stress hits your heart first — and this system is part of how it recovers. The receptors here help steady your heart rate and bring you back to baseline. The takeaway: they're genuinely sensitive to dose, so a little goes a long way.",
       life: { tag: "Beyond cannabinoids", body: "Slow, steady breathing is one of the fastest ways to tell your heart it's safe to settle. No supplement required." },
-      sources: [ { cite: "Sultan et al. (2018), Pharmaceuticals — a systematic review and meta-analysis finds THC's effects on heart rate and blood pressure are dose-dependent.", href: "https://doi.org/10.3390/ph11010013" } ],
-      shop: { text: "Because your heart responds to how much THC you take, the dose really matters. Our Unwind line — Tipsy drinks and Ellevate gummies — is kept intentionally low, so it's easy to find your level.", cta: "Shop Low-Dose THC", href: "https://shop.myeq.com/collections/shop-for-relaxing-unwinding", guide: { label: "New to THC? Read the low-dose guide", href: "https://shop.myeq.com/blogs/education/low-dose-thc-science-backed-microdosing-guide-for-women" } }
+      sources: [ { cite: "Sultan et al. (2018), Pharmaceuticals — a systematic review and meta-analysis finds THC's effects on heart rate and blood pressure are dose-dependent.", href: "https://doi.org/10.3390/ph11010013" } ]
     },
     "lung": {
       type: "cb1",
       name: "Lungs",
       sub: "Airways · Inflammation",
       desc: "Even your breath runs through this system. Down in your airways, it helps the surrounding muscles relax and quiet inflammation — working in the background, somewhere you'd never think to look.",
-      life: { tag: "Beyond cannabinoids", body: "Singing, humming, even one long exhale gently work the airways and nerves this system helps tune." },
-      shop: { text: "Taken as an oil or softgel, cannabinoids reach this system from the inside — gentle, everyday support.", cta: "Explore oils & tinctures", href: "https://shop.myeq.com/collections/oils-tinctures" }
+      life: { tag: "Beyond cannabinoids", body: "Singing, humming, even one long exhale gently work the airways and nerves this system helps tune." }
     },
     "spine": {
       type: "cb1",
@@ -1113,8 +940,7 @@
       sub: "The Pain Switchboard",
       desc: "Think of your spine as the switchboard between your body and your brain. Receptors here can turn pain signals <em>down</em> before they ever reach you — quieting the message at the source, not just masking it.",
       life: { tag: "Beyond cannabinoids", body: "Gentle movement and daily stretching help keep these pain-dampening pathways switched on." },
-      sources: [ { cite: "Palazzo et al. (2010), Pharmaceuticals — a review of how cannabinoid receptors dampen pain through the brain-to-spinal-cord descending pathway.", href: "https://doi.org/10.3390/ph3082661" } ],
-      shop: { text: "For everyday aches and post-workout soreness, our Relief & Recovery line works right where you feel it.", cta: "Shop Relief & Recovery", href: "https://shop.myeq.com/collections/the-relief-and-recovery-kit" }
+      sources: [ { cite: "Palazzo et al. (2010), Pharmaceuticals — a review of how cannabinoid receptors dampen pain through the brain-to-spinal-cord descending pathway.", href: "https://doi.org/10.3390/ph3082661" } ]
     },
     "repro": {
       type: "cb1",
@@ -1125,16 +951,14 @@
       sources: [
         { cite: "Cui et al. (2017), Iran J Basic Med Sci — plasma anandamide rises and falls across the menstrual cycle, peaking at ovulation and tracking estradiol.", href: "https://doi.org/10.22038/IJBMS.2017.9488" },
         { cite: "Kim et al. (2022), Prog Mol Biol Transl Sci — estradiol modulates endocannabinoid signaling across the cycle.", href: "https://doi.org/10.1016/bs.pmbts.2022.06.010" }
-      ],
-      shop: { text: "It's why we formulate for women's bodies first — our hormone support is made to move with your cycle, not against it.", cta: "Shop hormone support", href: "https://shop.myeq.com/collections/the-daily-balance-kit" }
+      ]
     },
     "skin-cb1": {
       type: "cb1",
       name: "Skin — CB1",
       sub: "Oil · Hair Follicles",
       desc: "Your skin runs its own complete version of this system. CB1 receptors here help manage oil and the hair-growth cycle. Rub something on, and it goes to work right where you put it — no need to reach your bloodstream.",
-      life: { tag: "Beyond cannabinoids", body: "Colorful, antioxidant-rich foods support your skin from the inside out — what you eat shows up on your face." },
-      shop: { text: "Our topicals are made to work right where you smooth them on — meeting these receptors at the source.", cta: "Explore topicals", href: "https://shop.myeq.com/collections/topicals" }
+      life: { tag: "Beyond cannabinoids", body: "Colorful, antioxidant-rich foods support your skin from the inside out — what you eat shows up on your face." }
     },
     "immune": {
       type: "cb2",
@@ -1142,8 +966,7 @@
       sub: "Your Defense Network",
       desc: "Your immune cells are covered in CB2 receptors — the ECS's main line into your immune system. Their job isn't to shut your defenses down; it's to keep them from <em>overreacting</em>. Think dimmer switch, not off switch.",
       life: { tag: "Beyond cannabinoids", body: "Sleep is when your immune system recalibrates. It's the most powerful — and most skipped — way to support it." },
-      sources: [ { cite: "Munro, Thomas & Abu-Shaar (1993), Nature — the landmark paper identifying CB2, the cannabinoid receptor concentrated in immune tissue.", href: "https://doi.org/10.1038/365061a0" } ],
-      shop: { text: "So much of this resets while you sleep — our Sleep Health line is made to help you get the deep, real rest your body runs on.", cta: "Shop Sleep Health", href: "https://shop.myeq.com/collections/the-sleep-health-kit" }
+      sources: [ { cite: "Munro, Thomas & Abu-Shaar (1993), Nature — the landmark paper identifying CB2, the cannabinoid receptor concentrated in immune tissue.", href: "https://doi.org/10.1038/365061a0" } ]
     },
     "spleen": {
       type: "cb2",
@@ -1151,8 +974,7 @@
       sub: "Immune Headquarters",
       desc: "Your spleen is one of the most receptor-rich organs you have. As your immune system's filter and command center, it helps manage the low-grade inflammation behind that run-down, foggy, <em>tired-for-no-reason</em> feeling.",
       life: { tag: "Beyond cannabinoids", body: "Chronic stress quietly wears this balancing system down — protecting your downtime protects it." },
-      sources: [ { cite: "Munro, Thomas & Abu-Shaar (1993), Nature — CB2 receptor messenger RNA is found at its highest levels in the spleen.", href: "https://doi.org/10.1038/365061a0" } ],
-      shop: { text: "A steady daily foundation is the simplest way to support your whole system, head to toe.", cta: "Shop daily softgels", href: "https://shop.myeq.com/collections/softgels-capsules" }
+      sources: [ { cite: "Munro, Thomas & Abu-Shaar (1993), Nature — CB2 receptor messenger RNA is found at its highest levels in the spleen.", href: "https://doi.org/10.1038/365061a0" } ]
     },
     "liver": {
       type: "cb2",
@@ -1160,16 +982,14 @@
       sub: "Inflammation · Metabolism",
       desc: "Your liver — the body's master multitasker — uses these receptors to help manage inflammation and how it handles fat. It's one more place your body quietly works to keep itself in balance.",
       life: { tag: "Beyond cannabinoids", body: "Hydration, sleep, and going easy on alcohol do more for your liver than any supplement ever could." },
-      sources: [ { cite: "Julien et al. (2005), Gastroenterology — CB2 receptors in the liver play a protective, anti-inflammatory role.", href: "https://doi.org/10.1053/j.gastro.2004.12.050" } ],
-      shop: { text: "Rethinking your relationship with alcohol? Our Unwind line — Tipsy drinks and Ellevate gummies — offers a low-dose lift without the next-day fog.", cta: "Shop Unwind", href: "https://shop.myeq.com/collections/shop-for-relaxing-unwinding", guide: { label: "New to THC? Read the low-dose guide", href: "https://shop.myeq.com/blogs/education/low-dose-thc-science-backed-microdosing-guide-for-women" } }
+      sources: [ { cite: "Julien et al. (2005), Gastroenterology — CB2 receptors in the liver play a protective, anti-inflammatory role.", href: "https://doi.org/10.1053/j.gastro.2004.12.050" } ]
     },
     "pancreas": {
       type: "cb2",
       name: "Pancreas",
       sub: "Blood Sugar · Insulin",
       desc: "Blood sugar and insulin run through your pancreas — and so does the endocannabinoid system. The research here is still early, but it's a good reminder of how far this network reaches.",
-      life: { tag: "Beyond cannabinoids", body: "Steady blood sugar — protein, fiber, fewer spikes — is something your whole body thanks you for." },
-      shop: { text: "The takeaway: this system is everywhere. A consistent daily routine is what supports all of it.", cta: "Explore the full system", href: "https://shop.myeq.com/collections/shop-now" }
+      life: { tag: "Beyond cannabinoids", body: "Steady blood sugar — protein, fiber, fewer spikes — is something your whole body thanks you for." }
     },
     "colon": {
       type: "cb2",
@@ -1177,8 +997,7 @@
       sub: "The Gut–Brain Connection",
       desc: "Your gut is lined with these receptors end to end — and here's the exciting part: your gut and brain are in <em>constant conversation</em>. Your gut makes feel-good chemicals, shapes your mood, and talks back to your brain all day. This system sits right in the middle of that chat.",
       life: { tag: "Beyond cannabinoids", body: "Fiber and fermented foods feed the gut bacteria that keep this conversation healthy." },
-      sources: [ { cite: "Izzo & Sharkey (2010), Pharmacology & Therapeutics — a review of the endocannabinoid system across the gastrointestinal tract.", href: "https://doi.org/10.1016/j.pharmthera.2009.12.005" } ],
-      shop: { text: "Our Gut Health line is designed to support that gut–brain conversation from the inside.", cta: "Shop Gut Health", href: "https://shop.myeq.com/collections/the-gut-health-kit" }
+      sources: [ { cite: "Izzo & Sharkey (2010), Pharmacology & Therapeutics — a review of the endocannabinoid system across the gastrointestinal tract.", href: "https://doi.org/10.1016/j.pharmthera.2009.12.005" } ]
     },
     "bones": {
       type: "cb2",
@@ -1189,37 +1008,16 @@
       sources: [
         { cite: "Ofek et al. (2006), PNAS — the CB2 receptor regulates bone mass; its loss drives age-related bone loss.", href: "https://doi.org/10.1073/pnas.0504187103" },
         { cite: "Bab & Zimmer (2007), Br J Pharmacol — CB2 gene (CNR2) variants are associated with low bone density in women.", href: "https://doi.org/10.1038/sj.bjp.0707593" }
-      ],
-      shop: { text: "Bone health is a long game. Our daily, women-first formulas are made to support you season after season — perimenopause included.", cta: "Shop daily support", href: "https://shop.myeq.com/collections/the-daily-balance-kit" }
+      ]
     },
     "skin-cb2": {
       type: "cb2",
       name: "Skin — CB2",
       sub: "Two Receptors, One Layer",
       desc: "Your skin runs <em>both</em> receptors at once. CB2 here calms inflammation while CB1 handles repair — so a single topical works on two fronts at the same time, right where you need it.",
-      life: { tag: "Beyond cannabinoids", body: "A compound in black pepper, cloves, and rosemary — beta-caryophyllene — speaks to CB2 directly. Your spice rack, talking to your ECS." },
-      shop: { text: "One topical, both receptors. Ours are formulated to put that full-spectrum support right where you need it.", cta: "Explore topicals", href: "https://shop.myeq.com/collections/topicals" }
+      life: { tag: "Beyond cannabinoids", body: "A compound in black pepper, cloves, and rosemary — beta-caryophyllene — speaks to CB2 directly. Your spice rack, talking to your ECS." }
     }
   };
-
-  // product-type label derived from the collection — gives the card a shoppable feel
-  const TAGS = {
-    "the-calm-and-destress-kit": "Softgels · Melts",
-    "shop-now": "Shop all",
-    "tipsy": "Gummies · Drinks",
-    "shop-for-relaxing-unwinding": "Tipsy · Ellevate",
-    "oils-tinctures": "Oils · Tinctures",
-    "the-relief-and-recovery-kit": "Balms · Roll-ons",
-    "the-daily-balance-kit": "Daily softgels",
-    "topicals": "Balms · Roll-ons",
-    "the-sleep-health-kit": "Gummies · Softgels",
-    "softgels-capsules": "Softgels",
-    "the-gut-health-kit": "Powders · Softgels"
-  };
-  function tagFor(href) {
-    const slug = href.split('/collections/')[1] || '';
-    return TAGS[slug] || 'Shop the collection';
-  }
 
   // ---- light / dark toggle ----
   const themeToggle = document.getElementById('themeToggle');
@@ -1233,7 +1031,7 @@
     const dark = document.documentElement.getAttribute('data-theme') === 'dark';
     const next = dark ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
-    try { localStorage.setItem('eq-theme', next); } catch (e) {}
+    try { localStorage.setItem('ecs-theme', next); } catch (e) {}
     renderToggle();
   });
 
@@ -1314,15 +1112,6 @@
         <div class="beyond">
           <span class="spark">✦</span>
           <div class="b-body"><span class="b-label">${d.life.tag}</span>${d.life.body}</div>
-        </div>
-        <div class="shop">
-          <p class="shop-label">Your next step</p>
-          <p class="shop-body">${d.shop.text}</p>
-          <div class="shop-foot">
-            <span class="shop-tag">${tagFor(d.shop.href)}</span>
-            <a class="cta-btn" href="${d.shop.href}" target="_blank" rel="noopener">${d.shop.cta} <span class="arr">→</span></a>
-          </div>
-          ${d.shop.guide ? `<a class="shop-guide" href="${d.shop.guide.href}" target="_blank" rel="noopener">${d.shop.guide.label} <span class="arr">→</span></a>` : ''}
         </div>
       </div>`;
 
