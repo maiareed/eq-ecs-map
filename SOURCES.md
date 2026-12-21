@@ -249,12 +249,13 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ### In the pharmacopoeia for nearly a century
 
-**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. It stayed on the list until 1942. The receptors that explain its effects were not found until 1990.
+**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. Its exit was political. In 1937 Harry Anslinger, head of the Federal Bureau of Narcotics, took sensational newspaper stories to Congress and won the Marihuana Tax Act, over the objection of the American Medical Association. The Act taxed every cannabis transaction, physicians' included, and in 1942 cannabis left the list. The receptors that explain its effects were not found until 1990.
 
 **Sources:**
 
 - Stasiłowicz et al. (2021), Int J Mol Sci. Review: cannabis was first included in the United States Pharmacopoeia in 1851, as an analgesic, anticonvulsant and hypnotic. https://doi.org/10.3390/ijms22020778
 - Sinclair et al. (2023), Drugs. Review: cannabis was removed from the United States Pharmacopoeia in 1942. https://doi.org/10.1007/s40265-023-01951-z
+- Andreae et al. (2016), Am J Bioeth. Anslinger presented sensationalized newspaper clippings as proof of marijuana's harms; the 1937 Marijuana Tax Act taxed each transaction, including physicians'; the American Medical Association disapproved, and its consultant Dr. Woodward testified against the evidence used to support the Act. https://doi.org/10.1080/15265161.2016.1145282
 
 ### What happened when a drug switched CB1 off
 
