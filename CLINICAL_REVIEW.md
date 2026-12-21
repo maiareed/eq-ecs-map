@@ -1,0 +1,226 @@
+# Endocannabinoid System map: clinical review sheet
+
+Live page: https://maiareed.github.io/eq-ecs-map/
+
+This sheet lists every claim on the map next to its source, so a clinical reviewer can check the copy without clicking through the page. The map is member-level education. It is a draft for clinical review.
+
+## How the sources were checked
+
+- Every citation was looked up on PubMed in December 2026 and its abstract read against the claim it supports.
+- Checking was at abstract level. Full texts were not read, so details that only appear in a paper's body are unverified.
+- One paper has no abstract on PubMed: Hepler & Frank (1971). Only its title, journal and year were confirmed.
+
+## Questions for the reviewer
+
+1. **Welcome note.** "CBD works gently across the system, THC adds a lighter lift, and full-spectrum formulas bring the rest (CBN, CBG, and more)" has no source. Keep, reword or cut?
+2. **Opening line.** The lede says the system is at work on "mood, sleep, pain, and stress." No point on the map covers sleep, and no source is cited for it.
+3. **Gut receptor label.** The gut is labeled CB1 + CB2. The cited review's abstract confirms the system is in gut nerves, lining and immune cells but does not name which receptor sits where.
+4. **Heart.** The copy now says THC raises heart rate in people and mentions reports of serious cardiac events with high-potency products. Is the framing right for members?
+5. **Reproductive system.** The link between cycle phase and how cannabinoids feel rests on rodent data, and the copy says so. Is that the right level of caution?
+6. **Uncited lifestyle tips.** Four "Beyond cannabinoids" tips are general wellness statements with no citation: Retina, Skin · CB1, Liver, Pancreas.
+7. **Missing reviewer.** The page has no named clinical reviewer or review date beyond the citation check.
+
+## Introduction
+
+**Claim:** Scientists only cloned its first receptor in 1990, and most doctors still train with little or no teaching on it.
+
+- Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1). https://doi.org/10.1038/346561a0
+- Evanoff et al. (2017), Drug & Alcohol Dependence. Survey of U.S. medical education on medical marijuana, which is narrower than the endocannabinoid system itself. https://pubmed.ncbi.nlm.nih.gov/28892720/
+- McPartland et al. (2006), Gene. Evolutionary origins of the system. https://pubmed.ncbi.nlm.nih.gov/16434153/
+
+## The 14 points
+
+### Brain (CB1)
+
+**Copy:** Your brain holds more CB1 receptors than any other part of your body. They cluster in the regions that handle memory, movement and thinking. THC switches them on directly, which is where its lift comes from. CBD does not switch them on. In cell studies it turns their response down, one reason it brings no high.
+
+**Evidence label:** Human + animal. Receptor maps come from human and animal brain tissue. The CBD finding is from cell studies.
+
+**Lifestyle tip:** Your body makes its own cannabinoids, and exercise raises them. In human studies a hard run did it, while an easy walk did not.
+
+**Sources:**
+
+- Herkenham et al. (1990), PNAS. Maps cannabinoid receptors in human and animal brain tissue; binding is densest in regions tied to movement, memory and cognition. https://doi.org/10.1073/pnas.87.5.1932
+- Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1), linking it to the mood and cognition effects of cannabis. https://doi.org/10.1038/346561a0
+- Laprairie et al. (2015), Br J Pharmacol. In cell studies, CBD acts as a negative allosteric modulator of CB1, reducing the receptor's response to THC and 2-AG. https://doi.org/10.1111/bph.13250
+- Raichlen et al. (2012), J Exp Biol. Circulating endocannabinoids rose in humans after high-intensity running, with no significant rise after low-intensity walking. https://doi.org/10.1242/jeb.063677
+
+### Retina (CB1)
+
+**Copy:** Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest clinical reports on cannabis, published in 1971, looked at its effect on eye pressure.
+
+**Evidence label:** Human tissue & lab. Receptor locations were mapped in donated human eyes. What they do there is still being worked out.
+
+**Lifestyle tip:** Like the rest of you, your eyes run on a daily clock. Daylight in the morning and real darkness at night help keep it on time.
+
+**Sources:**
+
+- Straiker et al. (1999), Invest Ophthalmol Vis Sci. CB1 receptors are found across the human retina, including photoreceptors, and in the eye structures that regulate pressure. https://pubmed.ncbi.nlm.nih.gov/10476817/
+- Hepler & Frank (1971), JAMA. The early report on marijuana smoking and intraocular pressure. https://pubmed.ncbi.nlm.nih.gov/5109652/
+
+### Heart (CB1)
+
+**Copy:** Your heart and blood vessels respond to cannabinoids, mostly through CB1. In human studies, THC raises heart rate, by about 8 beats a minute on average. Animal studies show the opposite, a reminder that animal results don't always carry over. Reviews have linked high-potency THC and synthetic cannabinoids to serious heart events, so strength and dose matter here.
+
+**Evidence label:** Human studies. Pooled human trials for heart rate. Most blood-pressure data come from animals.
+
+**Lifestyle tip:** Slow breathing, under ten breaths a minute, raises heart rate variability, a marker of a nervous system at rest.
+
+**Sources:**
+
+- Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies: acute THC raised heart rate in humans (about 8 bpm) and lowered heart rate and blood pressure in animals. https://doi.org/10.3390/ph11010013
+- Pacher et al. (2018), Nat Rev Cardiol. Review: THC's cardiovascular effects run through CB1; rising THC potency and synthetic cannabinoids have come with reports of serious cardiovascular events. https://doi.org/10.1038/nrcardio.2017.130
+- Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety. https://doi.org/10.3389/fnhum.2018.00353
+
+### Lungs (CB1)
+
+**Copy:** The nerves in your airways carry CB1 receptors, and lung tissue makes its own anandamide. In rodent studies that anandamide calmed cough and airway spasm set off by an irritant. Under other conditions it tightened the airways instead, which may explain why cannabis opens the airways for some people and narrows them for others.
+
+**Evidence label:** Animal studies. Rodent studies. The human picture is mixed.
+
+**Lifestyle tip:** Slow, unhurried breathing has a calming effect of its own. Studies link it to more relaxation and less anxiety.
+
+**Sources:**
+
+- Calignano et al. (2000), Nature. In rodents, anandamide acting on CB1 receptors on airway nerves inhibited irritant-evoked cough and bronchospasm, and caused bronchospasm when vagal tone was removed. https://doi.org/10.1038/35040576
+- Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
+- Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety. https://doi.org/10.3389/fnhum.2018.00353
+
+### Spinal Cord (CB1)
+
+**Copy:** Your brainstem and spinal cord work as a switchboard for pain. Cannabinoid receptors in the brainstem help activate a pathway that runs down to the spinal cord and turns pain signals down before they reach awareness. Opioids use the same route.
+
+**Evidence label:** Animal studies. Mapped in animal pain models. Human pain trials are a separate body of evidence.
+
+**Lifestyle tip:** Exercise brings its own pain relief, and this system may be part of the reason. A 50-minute run or ride activated it in a small human study.
+
+**Sources:**
+
+- Palazzo et al. (2010), Pharmaceuticals. Review of how cannabinoid receptors drive the descending pain-inhibiting pathway from brainstem to spinal cord, drawn from animal pain models. https://doi.org/10.3390/ph3082661
+- Sparling et al. (2003), Neuroreport. Fifty minutes of moderate running or cycling activated the endocannabinoid system in trained men; proposed as a mechanism for exercise-induced pain relief. https://doi.org/10.1097/00001756-200312020-00015
+
+### Reproductive System (CB1)
+
+**Copy:** Your uterus and ovaries carry these receptors, and your own cannabinoid levels rise and fall with your cycle. Anandamide peaks at ovulation and drops to its lowest in the luteal phase, tracking estradiol. In rodents, the response to cannabinoids also shifts with cycle phase. Whether that explains why CBD or THC can feel different across the month has not been tested in women.
+
+**Evidence label:** Human + animal. Hormone and anandamide levels were measured in women. The response-by-phase findings are from rodents.
+
+**Lifestyle tip:** This system depends on dietary fat. In mice, a diet short on omega-3s left CB1 receptors in the brain unable to signal properly.
+
+**Sources:**
+
+- Cui et al. (2017), Iran J Basic Med Sci. Plasma anandamide peaks at ovulation, is lowest in the luteal phase, and correlates with estradiol, FSH and LH. https://doi.org/10.22038/IJBMS.2017.9488
+- El-Talatini et al. (2010), Fertil Steril. An independent cohort with the same pattern: peak anandamide at ovulation, positively correlated with estradiol. https://doi.org/10.1016/j.fertnstert.2008.12.033
+- Kim et al. (2023), Prog Mol Biol Transl Sci. Review of rodent studies: estradiol modulates endocannabinoid signaling, and responses to cannabinoids vary across the estrus cycle. https://doi.org/10.1016/bs.pmbts.2022.06.010
+- Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
+- Lafourcade et al. (2011), Nat Neurosci. In mice, lifelong omega-3 deficiency uncoupled CB1 receptors from their signaling proteins and abolished endocannabinoid-mediated synaptic function. https://doi.org/10.1038/nn.2736
+
+### Skin · CB1 (CB1)
+
+**Copy:** Your skin runs its own complete version of this system. CB1 sits on the nerve fibers in your skin and inside hair follicles. In lab-grown human follicles, switching CB1 on slowed hair growth, which has researchers looking at CB1 blockers for hair loss.
+
+**Evidence label:** Human tissue & lab. Human skin samples and follicles grown in the lab, so real-world effects are unproven.
+
+**Lifestyle tip:** Your skin reflects your general health. Sleep and sun protection both show up there.
+
+**Sources:**
+
+- Bíró et al. (2009), Trends Pharmacol Sci. Review of the skin's own endocannabinoid system and its role in cell growth, oil glands, hair follicles and immune balance. https://doi.org/10.1016/j.tips.2009.05.004
+- Ständer et al. (2005), J Dermatol Sci. In human skin, CB1 and CB2 are found on nerve fibers, mast cells, keratinocytes, hair follicles and oil glands, in complementary patterns. https://doi.org/10.1016/j.jdermsci.2005.01.007
+- Telek et al. (2007), FASEB J. In cultured human hair follicles, anandamide and THC inhibited hair growth through CB1. https://doi.org/10.1096/fj.06-7689com
+
+### Immune System (CB2)
+
+**Copy:** CB2 is the receptor of your immune system. In human immune tissue it is 10 to 100 times more abundant than CB1, with B cells and natural killer cells carrying the most. In lab studies, activating CB2 dials inflammatory signals down. Think dimmer switch more than off switch.
+
+**Evidence label:** Human tissue & lab. Receptor counts come from human immune cells. Anti-inflammatory effects were shown in human blood cells and in mice.
+
+**Lifestyle tip:** Sleep shapes your immune system. In one study, sleeping the night after a vaccination produced a stronger, longer-lasting antibody response.
+
+**Sources:**
+
+- Munro, Thomas & Abu-Shaar (1993), Nature. The cloning of CB2, a cannabinoid receptor absent from the brain and expressed in immune cells of the spleen. https://doi.org/10.1038/365061a0
+- Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
+- Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice. https://doi.org/10.1073/pnas.0803601105
+- Besedovsky, Lange & Born (2012), Pflügers Arch. Review: sleep regulates immune function; sleep after hepatitis A vaccination increased antigen-specific T cells and antibody levels. https://doi.org/10.1007/s00424-011-1044-0
+
+### Spleen (CB2)
+
+**Copy:** Your spleen filters your blood and houses a large share of your immune cells. It is also where CB2 was first found, in 1993. In human tissue, CB2 is as abundant in the spleen as CB1 is in the brain.
+
+**Evidence label:** Human tissue & lab. Receptor levels were measured in human tissue. What CB2 does in the spleen day to day is less studied.
+
+**Lifestyle tip:** Chronic stress wears this system down. Across animal studies, long-term stress reliably reduced CB1 receptors in the brain.
+
+**Sources:**
+
+- Munro, Thomas & Abu-Shaar (1993), Nature. The cloning of CB2, a cannabinoid receptor absent from the brain and expressed in immune cells of the spleen. https://doi.org/10.1038/365061a0
+- Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
+- Morena et al. (2016), Neuropsychopharmacology. Review: in animal studies, chronic stress reliably reduces CB1 receptors in almost every brain region examined. https://doi.org/10.1038/npp.2015.166
+
+### Liver (CB1 + CB2)
+
+**Copy:** Your liver shows the two receptors doing different jobs. In mice, CB1 in liver cells switches on fat production, and a high-fat diet turns that signal up. CB2 is absent from healthy human liver but appears in scarred tissue, where lab and mouse studies suggest it works to limit the scarring.
+
+**Evidence label:** Human + animal. Human liver biopsies for CB2. The fat-production findings are from mice.
+
+**Lifestyle tip:** Going easy on alcohol is the most direct favor you can do your liver.
+
+**Sources:**
+
+- Osei-Hyiaman et al. (2005), J Clin Invest. In mice, CB1 activation in the liver increased fatty acid synthesis; a high-fat diet raised liver anandamide and CB1 density. https://doi.org/10.1172/JCI23057
+- Julien et al. (2005), Gastroenterology. CB2 was not detected in normal human liver and was strongly upregulated in cirrhosis; it showed antifibrogenic effects in cells and mice. https://doi.org/10.1053/j.gastro.2004.12.050
+
+### Pancreas (CB1 + CB2)
+
+**Copy:** The cells in your pancreas that manage blood sugar carry both receptors. In isolated human islets, switching on CB1 increased insulin and glucagon release, while CB2 lowered insulin release. This is early, lab-only research, and what it means for blood sugar in daily life is unknown.
+
+**Evidence label:** Human tissue & lab. Human islet cells studied outside the body.
+
+**Lifestyle tip:** Meals with protein and fiber lead to gentler blood sugar swings than refined carbs alone.
+
+**Sources:**
+
+- Bermúdez-Silva et al. (2008), Diabetologia. Human islets express CB1 and CB2; in vitro, CB1 stimulation enhanced insulin and glucagon secretion and CB2 stimulation lowered insulin secretion. https://doi.org/10.1007/s00125-007-0890-y
+
+### Gut (CB1 + CB2)
+
+**Copy:** This system runs the length of your gut: in its nerve network, its lining and its immune cells. It helps regulate how food moves through, nausea, gut sensation and inflammation. Your gut's nerve network is in constant conversation with your brain, and this system works on that line. Most of what is known about treating gut problems this way still comes from animal models.
+
+**Evidence label:** Human + animal. A review of anatomical and drug studies. Most treatment findings are preclinical.
+
+**Lifestyle tip:** In a 17-week human trial, a diet high in fermented foods increased gut microbe diversity and lowered markers of inflammation.
+
+**Sources:**
+
+- Izzo & Sharkey (2010), Pharmacol Ther. Review: the endocannabinoid system is distributed throughout the gut (enteric nerves, lining and immune cells) and regulates motility, nausea, visceral sensation and inflammation. https://doi.org/10.1016/j.pharmthera.2009.12.005
+- Wastyk et al. (2021), Cell. Seventeen-week randomized trial in healthy adults: a high-fermented-food diet increased gut microbiota diversity and decreased inflammatory markers. https://doi.org/10.1016/j.cell.2021.06.019
+
+### Bones (CB2)
+
+**Copy:** Your bones have cannabinoid receptors, in the cells that build bone and the cells that break it down. Mice without CB2 lose bone faster as they age. In women, variants of the CB2 gene have been linked to low bone density and postmenopausal osteoporosis.
+
+**Evidence label:** Human + animal. Mouse studies for the mechanism. Human genetic association studies for bone density.
+
+**Lifestyle tip:** Exercise helps protect bone after menopause. A review of 43 trials found a small but real benefit, clearest with strength training and mixed programs.
+
+**Sources:**
+
+- Ofek et al. (2006), PNAS. Mice lacking CB2 show accelerated age-related bone loss; CB2 is expressed in the cells that form and resorb bone. https://doi.org/10.1073/pnas.0504187103
+- Karsak et al. (2005), Hum Mol Genet. Variants in the CB2 gene (CNR2) were associated with postmenopausal osteoporosis in a human case-control study. https://doi.org/10.1093/hmg/ddi370
+- Bab & Zimmer (2008), Br J Pharmacol. Review: bone cells make endocannabinoids and express CB2; CNR2 variants in women are associated with low bone mineral density. https://doi.org/10.1038/sj.bjp.0707593
+- Howe et al. (2011), Cochrane Database Syst Rev. Forty-three trials in postmenopausal women: exercise had a small but significant effect on bone density, strongest for resistance training (hip) and combined programs (spine). https://doi.org/10.1002/14651858.CD000333.pub2
+
+### Skin · CB2 (CB2)
+
+**Copy:** Your skin carries both receptors, arranged in complementary patterns. CB2 sits on the skin's immune cells and in its oil glands. In lab-grown human oil-gland cells, CB2 drove oil production, which is why researchers are studying it for acne and dry skin.
+
+**Evidence label:** Human tissue & lab. Human skin samples and cells grown in the lab.
+
+**Lifestyle tip:** Beta-caryophyllene, a compound in many common spices and food plants, binds CB2 directly. Your spice rack, talking to your ECS.
+
+**Sources:**
+
+- Ständer et al. (2005), J Dermatol Sci. In human skin, CB1 and CB2 are found on nerve fibers, mast cells, keratinocytes, hair follicles and oil glands, in complementary patterns. https://doi.org/10.1016/j.jdermsci.2005.01.007
+- Dobrosi et al. (2008), FASEB J. Human oil-gland cells in culture express CB2, not CB1; endocannabinoids increased their lipid production through CB2. https://doi.org/10.1096/fj.07-104877
+- Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice. https://doi.org/10.1073/pnas.0803601105

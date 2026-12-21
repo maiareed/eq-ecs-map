@@ -392,7 +392,7 @@
   .dot.explored:not(.active) .halo { animation: none; opacity: 0.55; r: 11px; }
 
   /* legend filtering dims the other family */
-  svg.filter-cb1 .dot.cb2,
+  svg.filter-cb1 .dot.cb2:not(.both),
   svg.filter-cb2 .dot.cb1 { opacity: 0.16; }
 
   .dot .core {
@@ -591,8 +591,36 @@
   }
   .desc em { font-style: italic; }
 
+  /* evidence label: where the finding comes from */
+  .ev {
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: var(--text-soft);
+    margin-bottom: 20px;
+  }
+  .ev-label {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-dim);
+    margin-right: 8px;
+  }
+  .ev-level {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    margin-right: 8px;
+  }
+  .ev-note { display: block; margin-top: 6px; }
+
   /* "The science" — a quiet, collapsible citation list for the curious / clinical reader */
   .science { margin-bottom: 22px; }
+  .detail .science { margin: 18px 0 0; }
   .science summary {
     list-style: none;
     cursor: pointer;
@@ -715,12 +743,13 @@
   <header>
     <div class="kicker">The Most Important System You've Never Heard Of</div>
     <h1>The Endocannabinoid System</h1>
-    <p class="lede">Chances are you've never heard of it — yet right now it's quietly steadying your mood, sleep, pain, and stress, keeping your whole body in balance. Science only discovered this system in <span id="statYear">1990</span>, so most of us — doctors included — were never taught it exists.</p>
+    <p class="lede">Chances are you've never heard of it — yet right now it's quietly at work on your mood, sleep, pain, and stress, keeping your whole body in balance. Scientists only cloned its first receptor in <span id="statYear">1990</span>, and most doctors still train with little or no teaching on it.</p>
     <details class="science hero-science">
       <summary>The science <span class="chev">›</span></summary>
       <ul>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/16434153/" target="_blank" rel="noopener">McPartland et al. (2006), Gene — traces the endocannabinoid system's evolutionary origins back roughly 600 million years, across the animal kingdom.</a></li>
-        <li><a href="https://pubmed.ncbi.nlm.nih.gov/28892720/" target="_blank" rel="noopener">Evanoff et al. (2017), Drug &amp; Alcohol Dependence — only 9% of North American medical schools included medical cannabis in their curriculum; two-thirds of deans said graduates weren't prepared.</a></li>
+        <li><a href="https://doi.org/10.1038/346561a0" target="_blank" rel="noopener">Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1).</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/28892720/" target="_blank" rel="noopener">Evanoff et al. (2017), Drug &amp; Alcohol Dependence. Only 9% of U.S. medical school curricula documented content on medical marijuana; two-thirds of deans said graduates were not at all prepared to prescribe it, and 85% of residents surveyed reported no education on it.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/16434153/" target="_blank" rel="noopener">McPartland et al. (2006), Gene. Traces the system's evolutionary origins: CB1-like receptors appear across the animal kingdom, and some of its enzymes are older still.</a></li>
       </ul>
     </details>
   </header>
@@ -845,13 +874,13 @@
             <g class="dot cb2" data-id="spleen" transform="translate(205,250)" tabindex="0" role="button" aria-label="Spleen, CB2 receptor">
               <circle class="hit"/><circle class="halo"/><circle class="ripple"/><circle class="ripple second"/><circle class="core"/>
             </g>
-            <g class="dot cb2" data-id="liver" transform="translate(212,290)" tabindex="0" role="button" aria-label="Liver, CB2 receptor">
+            <g class="dot cb2 both" data-id="liver" transform="translate(212,290)" tabindex="0" role="button" aria-label="Liver, CB1 and CB2 receptors">
               <circle class="hit"/><circle class="halo"/><circle class="ripple"/><circle class="ripple second"/><circle class="core"/>
             </g>
-            <g class="dot cb2" data-id="pancreas" transform="translate(214,330)" tabindex="0" role="button" aria-label="Pancreas, CB2 receptor">
+            <g class="dot cb2 both" data-id="pancreas" transform="translate(214,330)" tabindex="0" role="button" aria-label="Pancreas, CB1 and CB2 receptors">
               <circle class="hit"/><circle class="halo"/><circle class="ripple"/><circle class="ripple second"/><circle class="core"/>
             </g>
-            <g class="dot cb2" data-id="colon" transform="translate(218,375)" tabindex="0" role="button" aria-label="Colon and gut, CB2 receptor">
+            <g class="dot cb2 both" data-id="colon" transform="translate(218,375)" tabindex="0" role="button" aria-label="Colon and gut, CB1 and CB2 receptors">
               <circle class="hit"/><circle class="halo"/><circle class="ripple"/><circle class="ripple second"/><circle class="core"/>
             </g>
             <g class="dot cb2" data-id="bones" transform="translate(196,440)" tabindex="0" role="button" aria-label="Bones, CB2 receptor">
@@ -887,7 +916,7 @@
 
   </div>
 
-  <p class="methodology">Rooted in peer-reviewed research — where you see <em>The science</em> on a point, tap to read the studies behind it.</p>
+  <p class="methodology">Every point lists its sources under <em>The science</em> and carries an evidence label, so you can see whether a finding comes from studies in people, human tissue, or animals. Citations last checked against PubMed abstracts: December 2026.</p>
 
   <p class="disclaimer">For education only — this isn't medical advice. CBD, THC, and related products are not intended to diagnose, treat, cure, or prevent any disease, and these statements have not been evaluated by the Food and Drug Administration. Low-dose THC products are for adults 21+.</p>
 </div>
@@ -903,120 +932,117 @@
 </div>
 
 <script>
+  // S = sources (each checked against its PubMed abstract), EV = evidence labels, DATA = the 14 points
+  const doi = d => "https://doi.org/" + d, pm = id => "https://pubmed.ncbi.nlm.nih.gov/" + id + "/";
+  const S = {
+    herkenham: { cite: "Herkenham et al. (1990), PNAS. Maps cannabinoid receptors in human and animal brain tissue; binding is densest in regions tied to movement, memory and cognition.", href: doi("10.1073/pnas.87.5.1932") },
+    matsuda: { cite: "Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1), linking it to the mood and cognition effects of cannabis.", href: doi("10.1038/346561a0") },
+    laprairie: { cite: "Laprairie et al. (2015), Br J Pharmacol. In cell studies, CBD acts as a negative allosteric modulator of CB1, reducing the receptor's response to THC and 2-AG.", href: doi("10.1111/bph.13250") },
+    raichlen: { cite: "Raichlen et al. (2012), J Exp Biol. Circulating endocannabinoids rose in humans after high-intensity running, with no significant rise after low-intensity walking.", href: doi("10.1242/jeb.063677") },
+    straiker: { cite: "Straiker et al. (1999), Invest Ophthalmol Vis Sci. CB1 receptors are found across the human retina, including photoreceptors, and in the eye structures that regulate pressure.", href: pm("10476817") },
+    hepler: { cite: "Hepler &amp; Frank (1971), JAMA. The early report on marijuana smoking and intraocular pressure.", href: pm("5109652") },
+    sultan: { cite: "Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies: acute THC raised heart rate in humans (about 8 bpm) and lowered heart rate and blood pressure in animals.", href: doi("10.3390/ph11010013") },
+    pacher: { cite: "Pacher et al. (2018), Nat Rev Cardiol. Review: THC's cardiovascular effects run through CB1; rising THC potency and synthetic cannabinoids have come with reports of serious cardiovascular events.", href: doi("10.1038/nrcardio.2017.130") },
+    zaccaro: { cite: "Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety.", href: doi("10.3389/fnhum.2018.00353") },
+    calignano: { cite: "Calignano et al. (2000), Nature. In rodents, anandamide acting on CB1 receptors on airway nerves inhibited irritant-evoked cough and bronchospasm, and caused bronchospasm when vagal tone was removed.", href: doi("10.1038/35040576") },
+    palazzo: { cite: "Palazzo et al. (2010), Pharmaceuticals. Review of how cannabinoid receptors drive the descending pain-inhibiting pathway from brainstem to spinal cord, drawn from animal pain models.", href: doi("10.3390/ph3082661") },
+    sparling: { cite: "Sparling et al. (2003), Neuroreport. Fifty minutes of moderate running or cycling activated the endocannabinoid system in trained men; proposed as a mechanism for exercise-induced pain relief.", href: doi("10.1097/00001756-200312020-00015") },
+    cui: { cite: "Cui et al. (2017), Iran J Basic Med Sci. Plasma anandamide peaks at ovulation, is lowest in the luteal phase, and correlates with estradiol, FSH and LH.", href: doi("10.22038/IJBMS.2017.9488") },
+    eltalatini: { cite: "El-Talatini et al. (2010), Fertil Steril. An independent cohort with the same pattern: peak anandamide at ovulation, positively correlated with estradiol.", href: doi("10.1016/j.fertnstert.2008.12.033") },
+    kim: { cite: "Kim et al. (2023), Prog Mol Biol Transl Sci. Review of rodent studies: estradiol modulates endocannabinoid signaling, and responses to cannabinoids vary across the estrus cycle.", href: doi("10.1016/bs.pmbts.2022.06.010") },
+    galiegue: { cite: "Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary.", href: doi("10.1111/j.1432-1033.1995.tb20780.x") },
+    lafourcade: { cite: "Lafourcade et al. (2011), Nat Neurosci. In mice, lifelong omega-3 deficiency uncoupled CB1 receptors from their signaling proteins and abolished endocannabinoid-mediated synaptic function.", href: doi("10.1038/nn.2736") },
+    biro: { cite: "Bíró et al. (2009), Trends Pharmacol Sci. Review of the skin's own endocannabinoid system and its role in cell growth, oil glands, hair follicles and immune balance.", href: doi("10.1016/j.tips.2009.05.004") },
+    stander: { cite: "Ständer et al. (2005), J Dermatol Sci. In human skin, CB1 and CB2 are found on nerve fibers, mast cells, keratinocytes, hair follicles and oil glands, in complementary patterns.", href: doi("10.1016/j.jdermsci.2005.01.007") },
+    telek: { cite: "Telek et al. (2007), FASEB J. In cultured human hair follicles, anandamide and THC inhibited hair growth through CB1.", href: doi("10.1096/fj.06-7689com") },
+    dobrosi: { cite: "Dobrosi et al. (2008), FASEB J. Human oil-gland cells in culture express CB2, not CB1; endocannabinoids increased their lipid production through CB2.", href: doi("10.1096/fj.07-104877") },
+    munro: { cite: "Munro, Thomas &amp; Abu-Shaar (1993), Nature. The cloning of CB2, a cannabinoid receptor absent from the brain and expressed in immune cells of the spleen.", href: doi("10.1038/365061a0") },
+    gertsch: { cite: "Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice.", href: doi("10.1073/pnas.0803601105") },
+    besedovsky: { cite: "Besedovsky, Lange &amp; Born (2012), Pflügers Arch. Review: sleep regulates immune function; sleep after hepatitis A vaccination increased antigen-specific T cells and antibody levels.", href: doi("10.1007/s00424-011-1044-0") },
+    morena: { cite: "Morena et al. (2016), Neuropsychopharmacology. Review: in animal studies, chronic stress reliably reduces CB1 receptors in almost every brain region examined.", href: doi("10.1038/npp.2015.166") },
+    osei: { cite: "Osei-Hyiaman et al. (2005), J Clin Invest. In mice, CB1 activation in the liver increased fatty acid synthesis; a high-fat diet raised liver anandamide and CB1 density.", href: doi("10.1172/JCI23057") },
+    julien: { cite: "Julien et al. (2005), Gastroenterology. CB2 was not detected in normal human liver and was strongly upregulated in cirrhosis; it showed antifibrogenic effects in cells and mice.", href: doi("10.1053/j.gastro.2004.12.050") },
+    bermudez: { cite: "Bermúdez-Silva et al. (2008), Diabetologia. Human islets express CB1 and CB2; in vitro, CB1 stimulation enhanced insulin and glucagon secretion and CB2 stimulation lowered insulin secretion.", href: doi("10.1007/s00125-007-0890-y") },
+    izzo: { cite: "Izzo &amp; Sharkey (2010), Pharmacol Ther. Review: the endocannabinoid system is distributed throughout the gut (enteric nerves, lining and immune cells) and regulates motility, nausea, visceral sensation and inflammation.", href: doi("10.1016/j.pharmthera.2009.12.005") },
+    wastyk: { cite: "Wastyk et al. (2021), Cell. Seventeen-week randomized trial in healthy adults: a high-fermented-food diet increased gut microbiota diversity and decreased inflammatory markers.", href: doi("10.1016/j.cell.2021.06.019") },
+    ofek: { cite: "Ofek et al. (2006), PNAS. Mice lacking CB2 show accelerated age-related bone loss; CB2 is expressed in the cells that form and resorb bone.", href: doi("10.1073/pnas.0504187103") },
+    karsak: { cite: "Karsak et al. (2005), Hum Mol Genet. Variants in the CB2 gene (CNR2) were associated with postmenopausal osteoporosis in a human case-control study.", href: doi("10.1093/hmg/ddi370") },
+    bab: { cite: "Bab &amp; Zimmer (2008), Br J Pharmacol. Review: bone cells make endocannabinoids and express CB2; CNR2 variants in women are associated with low bone mineral density.", href: doi("10.1038/sj.bjp.0707593") },
+    howe: { cite: "Howe et al. (2011), Cochrane Database Syst Rev. Forty-three trials in postmenopausal women: exercise had a small but significant effect on bone density, strongest for resistance training (hip) and combined programs (spine).", href: doi("10.1002/14651858.CD000333.pub2") }
+  };
+  const EV = { human: "Human studies", tissue: "Human tissue &amp; lab", animal: "Animal studies", mixed: "Human + animal" };
+  const T = "Beyond cannabinoids";
   const DATA = {
-    "brain": {
-      type: "cb1",
-      name: "Brain",
-      sub: "Mood · Memory · Calm",
-      desc: "Your brain has more of these receptors than anywhere else in your body — packed into the areas that run your <em>mood, memory, and sense of calm</em>. THC fits them directly, which is where that gentle lift comes from. CBD works more softly, helping quiet the noise without the high.",
-      life: { tag: "Beyond cannabinoids", body: "Your body makes its own version — anandamide, the “bliss molecule.” A real workout or a real laugh releases it for free." },
-      sources: [ { cite: "Herkenham et al. (1990), PNAS — CB1 receptor binding is densest in the brain regions that govern movement, memory, and emotion, and it tracks the effects cannabinoids produce.", href: "https://doi.org/10.1073/pnas.87.5.1932" } ]
-    },
-    "retina": {
-      type: "cb1",
-      name: "Retina",
-      sub: "The Eyes",
-      desc: "Yes — even your eyes have cannabinoid receptors. They're involved in how you process light and manage the pressure inside the eye. It's why some of the earliest cannabis research looked at eye health.",
-      life: { tag: "Beyond cannabinoids", body: "Like the rest of you, your eyes run on a daily clock — steady daylight and real darkness keep the whole system in rhythm." }
-    },
-    "heart": {
-      type: "cb1",
-      name: "Heart",
-      sub: "Heart Rate · Stress Recovery",
-      desc: "Stress hits your heart first — and this system is part of how it recovers. The receptors here help steady your heart rate and bring you back to baseline. The takeaway: they're genuinely sensitive to dose, so a little goes a long way.",
-      life: { tag: "Beyond cannabinoids", body: "Slow, steady breathing is one of the fastest ways to tell your heart it's safe to settle. No supplement required." },
-      sources: [ { cite: "Sultan et al. (2018), Pharmaceuticals — a systematic review and meta-analysis finds THC's effects on heart rate and blood pressure are dose-dependent.", href: "https://doi.org/10.3390/ph11010013" } ]
-    },
-    "lung": {
-      type: "cb1",
-      name: "Lungs",
-      sub: "Airways · Inflammation",
-      desc: "Even your breath runs through this system. Down in your airways, it helps the surrounding muscles relax and quiet inflammation — working in the background, somewhere you'd never think to look.",
-      life: { tag: "Beyond cannabinoids", body: "Singing, humming, even one long exhale gently work the airways and nerves this system helps tune." }
-    },
-    "spine": {
-      type: "cb1",
-      name: "Spinal Cord",
-      sub: "The Pain Switchboard",
-      desc: "Think of your spine as the switchboard between your body and your brain. Receptors here can turn pain signals <em>down</em> before they ever reach you — quieting the message at the source, not just masking it.",
-      life: { tag: "Beyond cannabinoids", body: "Gentle movement and daily stretching help keep these pain-dampening pathways switched on." },
-      sources: [ { cite: "Palazzo et al. (2010), Pharmaceuticals — a review of how cannabinoid receptors dampen pain through the brain-to-spinal-cord descending pathway.", href: "https://doi.org/10.3390/ph3082661" } ]
-    },
-    "repro": {
-      type: "cb1",
-      name: "Reproductive System",
-      sub: "Uterus · Ovaries · Your Cycle",
-      desc: "Here's the one that changes everything. Your uterus and ovaries are full of these receptors — and your own cannabinoid levels <em>rise and fall with your cycle</em>, tracking right alongside estrogen. So if CBD or THC feels different at different points in your month, it's not in your head — it's your physiology.",
-      life: { tag: "Beyond cannabinoids", body: "Your body builds its own cannabinoids from omega-3s and steady blood sugar — both help smooth the monthly swing." },
-      sources: [
-        { cite: "Cui et al. (2017), Iran J Basic Med Sci — plasma anandamide rises and falls across the menstrual cycle, peaking at ovulation and tracking estradiol.", href: "https://doi.org/10.22038/IJBMS.2017.9488" },
-        { cite: "Kim et al. (2022), Prog Mol Biol Transl Sci — estradiol modulates endocannabinoid signaling across the cycle.", href: "https://doi.org/10.1016/bs.pmbts.2022.06.010" }
-      ]
-    },
-    "skin-cb1": {
-      type: "cb1",
-      name: "Skin — CB1",
-      sub: "Oil · Hair Follicles",
-      desc: "Your skin runs its own complete version of this system. CB1 receptors here help manage oil and the hair-growth cycle. Rub something on, and it goes to work right where you put it — no need to reach your bloodstream.",
-      life: { tag: "Beyond cannabinoids", body: "Colorful, antioxidant-rich foods support your skin from the inside out — what you eat shows up on your face." }
-    },
-    "immune": {
-      type: "cb2",
-      name: "Immune System",
-      sub: "Your Defense Network",
-      desc: "Your immune cells are covered in CB2 receptors — the ECS's main line into your immune system. Their job isn't to shut your defenses down; it's to keep them from <em>overreacting</em>. Think dimmer switch, not off switch.",
-      life: { tag: "Beyond cannabinoids", body: "Sleep is when your immune system recalibrates. It's the most powerful — and most skipped — way to support it." },
-      sources: [ { cite: "Munro, Thomas & Abu-Shaar (1993), Nature — the landmark paper identifying CB2, the cannabinoid receptor concentrated in immune tissue.", href: "https://doi.org/10.1038/365061a0" } ]
-    },
-    "spleen": {
-      type: "cb2",
-      name: "Spleen",
-      sub: "Immune Headquarters",
-      desc: "Your spleen is one of the most receptor-rich organs you have. As your immune system's filter and command center, it helps manage the low-grade inflammation behind that run-down, foggy, <em>tired-for-no-reason</em> feeling.",
-      life: { tag: "Beyond cannabinoids", body: "Chronic stress quietly wears this balancing system down — protecting your downtime protects it." },
-      sources: [ { cite: "Munro, Thomas & Abu-Shaar (1993), Nature — CB2 receptor messenger RNA is found at its highest levels in the spleen.", href: "https://doi.org/10.1038/365061a0" } ]
-    },
-    "liver": {
-      type: "cb2",
-      name: "Liver",
-      sub: "Inflammation · Metabolism",
-      desc: "Your liver — the body's master multitasker — uses these receptors to help manage inflammation and how it handles fat. It's one more place your body quietly works to keep itself in balance.",
-      life: { tag: "Beyond cannabinoids", body: "Hydration, sleep, and going easy on alcohol do more for your liver than any supplement ever could." },
-      sources: [ { cite: "Julien et al. (2005), Gastroenterology — CB2 receptors in the liver play a protective, anti-inflammatory role.", href: "https://doi.org/10.1053/j.gastro.2004.12.050" } ]
-    },
-    "pancreas": {
-      type: "cb2",
-      name: "Pancreas",
-      sub: "Blood Sugar · Insulin",
-      desc: "Blood sugar and insulin run through your pancreas — and so does the endocannabinoid system. The research here is still early, but it's a good reminder of how far this network reaches.",
-      life: { tag: "Beyond cannabinoids", body: "Steady blood sugar — protein, fiber, fewer spikes — is something your whole body thanks you for." }
-    },
-    "colon": {
-      type: "cb2",
-      name: "Gut",
-      sub: "The Gut–Brain Connection",
-      desc: "Your gut is lined with these receptors end to end — and here's the exciting part: your gut and brain are in <em>constant conversation</em>. Your gut makes feel-good chemicals, shapes your mood, and talks back to your brain all day. This system sits right in the middle of that chat.",
-      life: { tag: "Beyond cannabinoids", body: "Fiber and fermented foods feed the gut bacteria that keep this conversation healthy." },
-      sources: [ { cite: "Izzo & Sharkey (2010), Pharmacology & Therapeutics — a review of the endocannabinoid system across the gastrointestinal tract.", href: "https://doi.org/10.1016/j.pharmthera.2009.12.005" } ]
-    },
-    "bones": {
-      type: "cb2",
-      name: "Bones",
-      sub: "Density · Strength",
-      desc: "Surprise — your <em>bones</em> have cannabinoid receptors, in the very cells that build and maintain them. And this matters most for women: a gene for the CB2 receptor is linked to bone density, and bone loss tends to speed up around perimenopause.",
-      life: { tag: "Beyond cannabinoids", body: "Weight-bearing movement — walking, lifting, dancing — is still the single best thing you can do for your bones." },
-      sources: [
-        { cite: "Ofek et al. (2006), PNAS — the CB2 receptor regulates bone mass; its loss drives age-related bone loss.", href: "https://doi.org/10.1073/pnas.0504187103" },
-        { cite: "Bab & Zimmer (2007), Br J Pharmacol — CB2 gene (CNR2) variants are associated with low bone density in women.", href: "https://doi.org/10.1038/sj.bjp.0707593" }
-      ]
-    },
-    "skin-cb2": {
-      type: "cb2",
-      name: "Skin — CB2",
-      sub: "Two Receptors, One Layer",
-      desc: "Your skin runs <em>both</em> receptors at once. CB2 here calms inflammation while CB1 handles repair — so a single topical works on two fronts at the same time, right where you need it.",
-      life: { tag: "Beyond cannabinoids", body: "A compound in black pepper, cloves, and rosemary — beta-caryophyllene — speaks to CB2 directly. Your spice rack, talking to your ECS." }
-    }
+    "brain": { type: "cb1", name: "Brain", sub: "Memory · Movement · Mood",
+      desc: "Your brain holds more CB1 receptors than any other part of your body. They cluster in the regions that handle <em>memory, movement and thinking</em>. THC switches them on directly, which is where its lift comes from. CBD does not switch them on. In cell studies it turns their response down, one reason it brings no high.",
+      ev: { level: "mixed", note: "Receptor maps come from human and animal brain tissue. The CBD finding is from cell studies." },
+      life: { tag: T, body: "Your body makes its own cannabinoids, and exercise raises them. In human studies a hard run did it, while an easy walk did not." },
+      sources: ["herkenham", "matsuda", "laprairie", "raichlen"] },
+    "retina": { type: "cb1", name: "Retina", sub: "The Eyes",
+      desc: "Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest clinical reports on cannabis, published in 1971, looked at its effect on eye pressure.",
+      ev: { level: "tissue", note: "Receptor locations were mapped in donated human eyes. What they do there is still being worked out." },
+      life: { tag: T, body: "Like the rest of you, your eyes run on a daily clock. Daylight in the morning and real darkness at night help keep it on time." },
+      sources: ["straiker", "hepler"] },
+    "heart": { type: "cb1", name: "Heart", sub: "Heart Rate · Blood Vessels",
+      desc: "Your heart and blood vessels respond to cannabinoids, mostly through CB1. In human studies, THC <em>raises</em> heart rate, by about 8 beats a minute on average. Animal studies show the opposite, a reminder that animal results don't always carry over. Reviews have linked high-potency THC and synthetic cannabinoids to serious heart events, so strength and dose matter here.",
+      ev: { level: "human", note: "Pooled human trials for heart rate. Most blood-pressure data come from animals." },
+      life: { tag: T, body: "Slow breathing, under ten breaths a minute, raises heart rate variability, a marker of a nervous system at rest." },
+      sources: ["sultan", "pacher", "zaccaro"] },
+    "lung": { type: "cb1", name: "Lungs", sub: "Airways · Cough Reflex",
+      desc: "The nerves in your airways carry CB1 receptors, and lung tissue makes its own anandamide. In rodent studies that anandamide calmed cough and airway spasm set off by an irritant. Under other conditions it tightened the airways instead, which may explain why cannabis opens the airways for some people and narrows them for others.",
+      ev: { level: "animal", note: "Rodent studies. The human picture is mixed." },
+      life: { tag: T, body: "Slow, unhurried breathing has a calming effect of its own. Studies link it to more relaxation and less anxiety." },
+      sources: ["calignano", "galiegue", "zaccaro"] },
+    "spine": { type: "cb1", name: "Spinal Cord", sub: "The Pain Switchboard",
+      desc: "Your brainstem and spinal cord work as a switchboard for pain. Cannabinoid receptors in the brainstem help activate a pathway that runs down to the spinal cord and turns pain signals <em>down</em> before they reach awareness. Opioids use the same route.",
+      ev: { level: "animal", note: "Mapped in animal pain models. Human pain trials are a separate body of evidence." },
+      life: { tag: T, body: "Exercise brings its own pain relief, and this system may be part of the reason. A 50-minute run or ride activated it in a small human study." },
+      sources: ["palazzo", "sparling"] },
+    "repro": { type: "cb1", name: "Reproductive System", sub: "Uterus · Ovaries · Your Cycle",
+      desc: "Your uterus and ovaries carry these receptors, and your own cannabinoid levels <em>rise and fall with your cycle</em>. Anandamide peaks at ovulation and drops to its lowest in the luteal phase, tracking estradiol. In rodents, the response to cannabinoids also shifts with cycle phase. Whether that explains why CBD or THC can feel different across the month has not been tested in women.",
+      ev: { level: "mixed", note: "Hormone and anandamide levels were measured in women. The response-by-phase findings are from rodents." },
+      life: { tag: T, body: "This system depends on dietary fat. In mice, a diet short on omega-3s left CB1 receptors in the brain unable to signal properly." },
+      sources: ["cui", "eltalatini", "kim", "galiegue", "lafourcade"] },
+    "skin-cb1": { type: "cb1", name: "Skin · CB1", sub: "Hair Follicles · Nerve Endings",
+      desc: "Your skin runs its own complete version of this system. CB1 sits on the nerve fibers in your skin and inside hair follicles. In lab-grown human follicles, switching CB1 on slowed hair growth, which has researchers looking at CB1 blockers for hair loss.",
+      ev: { level: "tissue", note: "Human skin samples and follicles grown in the lab, so real-world effects are unproven." },
+      life: { tag: T, body: "Your skin reflects your general health. Sleep and sun protection both show up there." },
+      sources: ["biro", "stander", "telek"] },
+    "immune": { type: "cb2", name: "Immune System", sub: "Your Defense Network",
+      desc: "CB2 is the receptor of your immune system. In human immune tissue it is 10 to 100 times more abundant than CB1, with B cells and natural killer cells carrying the most. In lab studies, activating CB2 dials inflammatory signals <em>down</em>. Think dimmer switch more than off switch.",
+      ev: { level: "tissue", note: "Receptor counts come from human immune cells. Anti-inflammatory effects were shown in human blood cells and in mice." },
+      life: { tag: T, body: "Sleep shapes your immune system. In one study, sleeping the night after a vaccination produced a stronger, longer-lasting antibody response." },
+      sources: ["munro", "galiegue", "gertsch", "besedovsky"] },
+    "spleen": { type: "cb2", name: "Spleen", sub: "Immune Headquarters",
+      desc: "Your spleen filters your blood and houses a large share of your immune cells. It is also where CB2 was first found, in 1993. In human tissue, CB2 is as abundant in the spleen as CB1 is in the brain.",
+      ev: { level: "tissue", note: "Receptor levels were measured in human tissue. What CB2 does in the spleen day to day is less studied." },
+      life: { tag: T, body: "Chronic stress wears this system down. Across animal studies, long-term stress reliably reduced CB1 receptors in the brain." },
+      sources: ["munro", "galiegue", "morena"] },
+    "liver": { type: "cb2", both: true, name: "Liver", sub: "Fat Metabolism · Scarring",
+      desc: "Your liver shows the two receptors doing different jobs. In mice, CB1 in liver cells switches on fat production, and a high-fat diet turns that signal up. CB2 is absent from healthy human liver but appears in scarred tissue, where lab and mouse studies suggest it works to limit the scarring.",
+      ev: { level: "mixed", note: "Human liver biopsies for CB2. The fat-production findings are from mice." },
+      life: { tag: T, body: "Going easy on alcohol is the most direct favor you can do your liver." },
+      sources: ["osei", "julien"] },
+    "pancreas": { type: "cb2", both: true, name: "Pancreas", sub: "Blood Sugar · Insulin",
+      desc: "The cells in your pancreas that manage blood sugar carry both receptors. In isolated human islets, switching on CB1 increased insulin and glucagon release, while CB2 lowered insulin release. This is early, lab-only research, and what it means for blood sugar in daily life is unknown.",
+      ev: { level: "tissue", note: "Human islet cells studied outside the body." },
+      life: { tag: T, body: "Meals with protein and fiber lead to gentler blood sugar swings than refined carbs alone." },
+      sources: ["bermudez"] },
+    "colon": { type: "cb2", both: true, name: "Gut", sub: "Motility · Nausea · The Gut–Brain Line",
+      desc: "This system runs the length of your gut: in its nerve network, its lining and its immune cells. It helps regulate how food moves through, nausea, gut sensation and inflammation. Your gut's nerve network is in <em>constant conversation</em> with your brain, and this system works on that line. Most of what is known about treating gut problems this way still comes from animal models.",
+      ev: { level: "mixed", note: "A review of anatomical and drug studies. Most treatment findings are preclinical." },
+      life: { tag: T, body: "In a 17-week human trial, a diet high in fermented foods increased gut microbe diversity and lowered markers of inflammation." },
+      sources: ["izzo", "wastyk"] },
+    "bones": { type: "cb2", name: "Bones", sub: "Density · Strength",
+      desc: "Your <em>bones</em> have cannabinoid receptors, in the cells that build bone and the cells that break it down. Mice without CB2 lose bone faster as they age. In women, variants of the CB2 gene have been linked to low bone density and postmenopausal osteoporosis.",
+      ev: { level: "mixed", note: "Mouse studies for the mechanism. Human genetic association studies for bone density." },
+      life: { tag: T, body: "Exercise helps protect bone after menopause. A review of 43 trials found a small but real benefit, clearest with strength training and mixed programs." },
+      sources: ["ofek", "karsak", "bab", "howe"] },
+    "skin-cb2": { type: "cb2", name: "Skin · CB2", sub: "Oil Glands · Immune Cells",
+      desc: "Your skin carries <em>both</em> receptors, arranged in complementary patterns. CB2 sits on the skin's immune cells and in its oil glands. In lab-grown human oil-gland cells, CB2 drove oil production, which is why researchers are studying it for acne and dry skin.",
+      ev: { level: "tissue", note: "Human skin samples and cells grown in the lab." },
+      life: { tag: T, body: "Beta-caryophyllene, a compound in many common spices and food plants, binds CB2 directly. Your spice rack, talking to your ECS." },
+      sources: ["stander", "dobrosi", "gertsch"] }
   };
 
   // ---- light / dark toggle ----
@@ -1098,7 +1124,7 @@
     discovered.add(dot.dataset.id);
     updateTracker();
 
-    const typeLabel = d.type === 'cb1' ? 'CB1 Receptor' : 'CB2 Receptor';
+    const typeLabel = d.both ? 'CB1 + CB2 Receptors' : d.type === 'cb1' ? 'CB1 Receptor' : 'CB2 Receptor';
     const accent = d.type === 'cb1' ? 'var(--cb1)' : 'var(--cb2)';
 
     const html = `
@@ -1108,11 +1134,12 @@
         <p class="anat">${d.sub}</p>
         <hr class="div">
         <p class="desc">${d.desc}</p>
-        ${d.sources ? `<details class="science"><summary>The science <span class="chev">›</span></summary><ul>${d.sources.map(s => `<li><a href="${s.href}" target="_blank" rel="noopener">${s.cite}</a></li>`).join('')}</ul></details>` : ''}
+        <p class="ev"><span class="ev-label">Evidence</span><span class="ev-level">${EV[d.ev.level]}</span><span class="ev-note">${d.ev.note}</span></p>
         <div class="beyond">
           <span class="spark">✦</span>
           <div class="b-body"><span class="b-label">${d.life.tag}</span>${d.life.body}</div>
         </div>
+        <details class="science"><summary>The science <span class="chev">›</span></summary><ul>${d.sources.map(k => `<li><a href="${S[k].href}" target="_blank" rel="noopener">${S[k].cite}</a></li>`).join('')}</ul></details>
       </div>`;
 
     if (isPhone()) {
