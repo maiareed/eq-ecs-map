@@ -26,6 +26,7 @@ This sheet lists every claim on the map next to its source, so a clinical review
 
 - Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1). https://doi.org/10.1038/346561a0
 - Evanoff et al. (2017), Drug & Alcohol Dependence. Survey of U.S. medical education on medical marijuana, which is narrower than the endocannabinoid system itself. https://pubmed.ncbi.nlm.nih.gov/28892720/
+- Cristino, Bisogno & Di Marzo (2020), Nat Rev Neurol. Source for the welcome panel line introducing the "endocannabinoidome," the expanded system of related mediators, receptors and enzymes. https://doi.org/10.1038/s41582-019-0284-z
 - McPartland et al. (2006), Gene. Evolutionary origins of the system. https://pubmed.ncbi.nlm.nih.gov/16434153/
 
 ## The 14 points
