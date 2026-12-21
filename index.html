@@ -656,6 +656,42 @@
   }
   .science a:hover { color: var(--cb2); border-bottom-color: var(--cb2); }
 
+  /* ---------- Backstory cards ---------- */
+
+  .backstory { margin: 52px auto 0; }
+  .backstory-eyebrow {
+    text-align: center;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--cb2);
+    margin-bottom: 18px;
+  }
+  .backstory-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 760px) { .backstory-grid { grid-template-columns: 1fr; } }
+  .back-card {
+    padding: 26px 26px 22px;
+    border-radius: 20px;
+    border: 1px solid var(--line);
+    background: var(--bg-panel);
+  }
+  .back-label {
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-dim);
+    margin-bottom: 8px;
+  }
+  .back-card h3 {
+    font-family: "Feature Deck", "Fraunces", Georgia, serif;
+    font-weight: normal;
+    font-size: 21px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+  .back-body { font-size: 14px; line-height: 1.75; color: var(--text-soft); margin-bottom: 16px; }
+  .back-card .science { margin-bottom: 0; }
+
   /* credibility line near the footer */
   .methodology {
     max-width: 560px;
@@ -918,6 +954,37 @@
 
   </div>
 
+  <section class="backstory" aria-label="Backstory">
+    <p class="backstory-eyebrow">Two pieces of the backstory</p>
+    <div class="backstory-grid">
+      <article class="back-card">
+        <p class="back-label">History</p>
+        <h3>In the pharmacopoeia for nearly a century</h3>
+        <p class="back-body">Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. It stayed on the list until 1942. The receptors that explain its effects were not found until 1990.</p>
+        <details class="science">
+          <summary>The science <span class="chev">›</span></summary>
+          <ul>
+            <li><a href="https://doi.org/10.3390/ijms22020778" target="_blank" rel="noopener">Stasiłowicz et al. (2021), Int J Mol Sci. Review: cannabis was first included in the United States Pharmacopoeia in 1851, as an analgesic, anticonvulsant and hypnotic.</a></li>
+            <li><a href="https://doi.org/10.1007/s40265-023-01951-z" target="_blank" rel="noopener">Sinclair et al. (2023), Drugs. Review: cannabis was removed from the United States Pharmacopoeia in 1942.</a></li>
+          </ul>
+        </details>
+      </article>
+      <article class="back-card">
+        <p class="back-label">Clinical trials</p>
+        <h3>What happened when a drug switched CB1 off</h3>
+        <p class="back-body">A weight-loss drug called rimonabant worked by blocking CB1. People taking it lost about 4.7 kg more than placebo over a year. They were also 2.5 times more likely to stop treatment because of depressed mood, and anxiety rose too. A trial of 18,695 patients in 42 countries was halted early over psychiatric side effects, and by late 2008 the drug was gone. It remains some of the clearest human evidence that this system helps regulate mood.</p>
+        <details class="science">
+          <summary>The science <span class="chev">›</span></summary>
+          <ul>
+            <li><a href="https://doi.org/10.1016/S0140-6736(07)61721-8" target="_blank" rel="noopener">Christensen et al. (2007), Lancet. Meta-analysis of four randomized trials (4,105 participants): rimonabant 20 mg produced 4.7 kg greater weight loss than placebo; patients were 2.5 times more likely to discontinue for depressive mood disorders and 3 times more likely for anxiety.</a></li>
+            <li><a href="https://doi.org/10.1016/S0140-6736(10)60935-X" target="_blank" rel="noopener">Topol et al. (2010), Lancet. The CRESCENDO trial (18,695 patients, 42 countries) was discontinued early over regulators' concerns about suicide; serious psychiatric side effects occurred in 2.5% on rimonabant and 1.3% on placebo. Both the drug and the trial were terminated.</a></li>
+            <li><a href="https://doi.org/10.1590/s1516-44462009000200012" target="_blank" rel="noopener">Moreira &amp; Crippa (2009), Braz J Psychiatry. Review: experimental evidence suggests drugs that enhance CB1 activity may have anxiolytic and antidepressant effects, with the opposite reported for CB1 antagonists.</a></li>
+          </ul>
+        </details>
+      </article>
+    </div>
+  </section>
+
   <p class="methodology">Every point lists its sources under <em>The science</em> and carries an evidence label, so you can see whether a finding comes from studies in people, human tissue, or animals. Citations last checked against PubMed abstracts: December 2026.</p>
 
   <p class="disclaimer">For education only — this isn't medical advice. CBD, THC, and related products are not intended to diagnose, treat, cure, or prevent any disease, and these statements have not been evaluated by the Food and Drug Administration. Low-dose THC products are for adults 21+.</p>
@@ -943,8 +1010,8 @@
     raichlen: { cite: "Raichlen et al. (2012), J Exp Biol. Circulating endocannabinoids rose in humans after high-intensity running, with no significant rise after low-intensity walking.", href: doi("10.1242/jeb.063677") },
     straiker: { cite: "Straiker et al. (1999), Invest Ophthalmol Vis Sci. CB1 receptors are found across the human retina, including photoreceptors, and in the eye structures that regulate pressure.", href: pm("10476817") },
     hepler: { cite: "Hepler &amp; Frank (1971), JAMA. The early report on marijuana smoking and intraocular pressure.", href: pm("5109652") },
-    sultan: { cite: "Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies: acute THC raised heart rate in humans (about 8 bpm) and lowered heart rate and blood pressure in animals.", href: doi("10.3390/ph11010013") },
-    pacher: { cite: "Pacher et al. (2018), Nat Rev Cardiol. Review: THC's cardiovascular effects run through CB1; rising THC potency and synthetic cannabinoids have come with reports of serious cardiovascular events.", href: doi("10.1038/nrcardio.2017.130") },
+    sultan: { cite: "Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies of THC alone (mixtures with other cannabis extracts were excluded): acute THC raised heart rate in humans by about 8 bpm, dose-dependently, and lowered heart rate and blood pressure in animals. The authors also cite research in which CBD inhibited THC-induced tachycardia in humans.", href: doi("10.3390/ph11010013") },
+    sultancbd: { cite: "Sultan et al. (2017), Front Pharmacol. Meta-analysis of 25 studies across six species: CBD had no effect on heart rate or blood pressure under resting conditions and reduced the rise in both under stress.", href: doi("10.3389/fphar.2017.00081") },
     zaccaro: { cite: "Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety.", href: doi("10.3389/fnhum.2018.00353") },
     calignano: { cite: "Calignano et al. (2000), Nature. In rodents, anandamide acting on CB1 receptors on airway nerves inhibited irritant-evoked cough and bronchospasm, and caused bronchospasm when vagal tone was removed.", href: doi("10.1038/35040576") },
     palazzo: { cite: "Palazzo et al. (2010), Pharmaceuticals. Review of how cannabinoid receptors drive the descending pain-inhibiting pathway from brainstem to spinal cord, drawn from animal pain models.", href: doi("10.3390/ph3082661") },
@@ -985,11 +1052,11 @@
       ev: { level: "tissue", note: "Receptor locations were mapped in donated human eyes. What they do there is still being worked out." },
       life: { tag: T, body: "Like the rest of you, your eyes run on a daily clock. Daylight in the morning and real darkness at night help keep it on time." },
       sources: ["straiker", "hepler"] },
-    "heart": { type: "cb1", name: "Heart", sub: "Heart Rate · Blood Vessels",
-      desc: "Your heart and blood vessels respond to cannabinoids, mostly through CB1. In human studies, THC <em>raises</em> heart rate, by about 8 beats a minute on average. Animal studies show the opposite, a reminder that animal results don't always carry over. Reviews have linked high-potency THC and synthetic cannabinoids to serious heart events, so strength and dose matter here.",
-      ev: { level: "human", note: "Pooled human trials for heart rate. Most blood-pressure data come from animals." },
+    "heart": { type: "cb1", name: "Heart", sub: "Heart Rate · Dose",
+      desc: "Your heart carries CB1 receptors, and it responds to THC. In human studies of THC on its own, heart rate rose by about 8 beats a minute on average, and the rise scaled with dose. Those studies left out THC combined with other cannabis compounds, so they don't speak directly to full-spectrum products. The same review points to research in which CBD dampened the rise THC causes. On its own, CBD left resting heart rate unchanged in a pooled analysis.",
+      ev: { level: "human", note: "Pooled human trials of THC alone, for heart rate only. The CBD analysis draws mostly on animal studies." },
       life: { tag: T, body: "Slow breathing, under ten breaths a minute, raises heart rate variability, a marker of a nervous system at rest." },
-      sources: ["sultan", "pacher", "zaccaro"] },
+      sources: ["sultan", "sultancbd", "galiegue", "zaccaro"] },
     "lung": { type: "cb1", name: "Lungs", sub: "Airways · Cough Reflex",
       desc: "The nerves in your airways carry CB1 receptors, and lung tissue makes its own anandamide. In rodent studies that anandamide calmed cough and airway spasm set off by an irritant. Under other conditions it tightened the airways instead, which may explain why cannabis opens the airways for some people and narrows them for others.",
       ev: { level: "animal", note: "Rodent studies. The human picture is mixed." },

@@ -7,7 +7,7 @@ This sheet lists every claim on the map next to its source, so a clinical review
 ## How the sources were checked
 
 - Every citation was looked up on PubMed in December 2026 and its abstract read against the claim it supports.
-- Checking was at abstract level. Full texts were not read, so details that only appear in a paper's body are unverified.
+- Checking was at abstract level, so details that only appear in a paper's body are unverified. Exceptions, where open-access full text was read: Sultan et al. (2018) for the heart point, and the two reviews behind the pharmacopoeia dates.
 - One paper has no abstract on PubMed: Hepler & Frank (1971). Only its title, journal and year were confirmed.
 
 ## Questions for the reviewer
@@ -15,10 +15,11 @@ This sheet lists every claim on the map next to its source, so a clinical review
 1. **Welcome note.** "CBD works gently across the system, THC adds a lighter lift, and full-spectrum formulas bring the rest (CBN, CBG, and more)" has no source. Keep, reword or cut?
 2. **Opening line.** The lede says the system is at work on "mood, sleep, pain, and stress." No point on the map covers sleep, and no source is cited for it.
 3. **Gut receptor label.** The gut is labeled CB1 + CB2. The cited review's abstract confirms the system is in gut nerves, lining and immune cells but does not name which receptor sits where.
-4. **Heart.** The copy now says THC raises heart rate in people and mentions reports of serious cardiac events with high-potency products. Is the framing right for members?
+4. **Heart.** The heart-rate figure comes from studies of THC alone; the meta-analysis excluded THC mixed with other cannabis extracts, and the copy says so. The same paper notes that tachycardia is also reported after smoking cannabis, which the copy does not mention. Is the framing right?
 5. **Reproductive system.** The link between cycle phase and how cannabinoids feel rests on rodent data, and the copy says so. Is that the right level of caution?
 6. **Uncited lifestyle tips.** Four "Beyond cannabinoids" tips are general wellness statements with no citation: Retina, Skin · CB1, Liver, Pancreas.
-7. **Missing reviewer.** The page has no named clinical reviewer or review date beyond the citation check.
+7. **Backstory cards.** Two additions below the map: cannabis in the United States Pharmacopoeia (sources give 1850 or 1851 for its entry, so the copy says "the 1850s"), and the rimonabant trials as evidence that CB1 matters for mood. Is the rimonabant inference stated fairly?
+8. **Missing reviewer.** The page has no named clinical reviewer or review date beyond the citation check.
 
 ## Introduction
 
@@ -61,16 +62,17 @@ This sheet lists every claim on the map next to its source, so a clinical review
 
 ### Heart (CB1)
 
-**Copy:** Your heart and blood vessels respond to cannabinoids, mostly through CB1. In human studies, THC raises heart rate, by about 8 beats a minute on average. Animal studies show the opposite, a reminder that animal results don't always carry over. Reviews have linked high-potency THC and synthetic cannabinoids to serious heart events, so strength and dose matter here.
+**Copy:** Your heart carries CB1 receptors, and it responds to THC. In human studies of THC on its own, heart rate rose by about 8 beats a minute on average, and the rise scaled with dose. Those studies left out THC combined with other cannabis compounds, so they don't speak directly to full-spectrum products. The same review points to research in which CBD dampened the rise THC causes. On its own, CBD left resting heart rate unchanged in a pooled analysis.
 
-**Evidence label:** Human studies. Pooled human trials for heart rate. Most blood-pressure data come from animals.
+**Evidence label:** Human studies. Pooled human trials of THC alone, for heart rate only. The CBD analysis draws mostly on animal studies.
 
 **Lifestyle tip:** Slow breathing, under ten breaths a minute, raises heart rate variability, a marker of a nervous system at rest.
 
 **Sources:**
 
-- Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies: acute THC raised heart rate in humans (about 8 bpm) and lowered heart rate and blood pressure in animals. https://doi.org/10.3390/ph11010013
-- Pacher et al. (2018), Nat Rev Cardiol. Review: THC's cardiovascular effects run through CB1; rising THC potency and synthetic cannabinoids have come with reports of serious cardiovascular events. https://doi.org/10.1038/nrcardio.2017.130
+- Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies of THC alone (mixtures with other cannabis extracts were excluded): acute THC raised heart rate in humans by about 8 bpm, dose-dependently, and lowered heart rate and blood pressure in animals. The authors also cite research in which CBD inhibited THC-induced tachycardia in humans. https://doi.org/10.3390/ph11010013
+- Sultan et al. (2017), Front Pharmacol. Meta-analysis of 25 studies across six species: CBD had no effect on heart rate or blood pressure under resting conditions and reduced the rise in both under stress. https://doi.org/10.3389/fphar.2017.00081
+- Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
 - Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety. https://doi.org/10.3389/fnhum.2018.00353
 
 ### Lungs (CB1)
@@ -225,3 +227,24 @@ This sheet lists every claim on the map next to its source, so a clinical review
 - Ständer et al. (2005), J Dermatol Sci. In human skin, CB1 and CB2 are found on nerve fibers, mast cells, keratinocytes, hair follicles and oil glands, in complementary patterns. https://doi.org/10.1016/j.jdermsci.2005.01.007
 - Dobrosi et al. (2008), FASEB J. Human oil-gland cells in culture express CB2, not CB1; endocannabinoids increased their lipid production through CB2. https://doi.org/10.1096/fj.07-104877
 - Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice. https://doi.org/10.1073/pnas.0803601105
+
+## Backstory cards
+
+### In the pharmacopoeia for nearly a century
+
+**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. It stayed on the list until 1942. The receptors that explain its effects were not found until 1990.
+
+**Sources:**
+
+- Stasiłowicz et al. (2021), Int J Mol Sci. Review: cannabis was first included in the United States Pharmacopoeia in 1851, as an analgesic, anticonvulsant and hypnotic. https://doi.org/10.3390/ijms22020778
+- Sinclair et al. (2023), Drugs. Review: cannabis was removed from the United States Pharmacopoeia in 1942. https://doi.org/10.1007/s40265-023-01951-z
+
+### What happened when a drug switched CB1 off
+
+**Copy:** A weight-loss drug called rimonabant worked by blocking CB1. People taking it lost about 4.7 kg more than placebo over a year. They were also 2.5 times more likely to stop treatment because of depressed mood, and anxiety rose too. A trial of 18,695 patients in 42 countries was halted early over psychiatric side effects, and by late 2008 the drug was gone. It remains some of the clearest human evidence that this system helps regulate mood.
+
+**Sources:**
+
+- Christensen et al. (2007), Lancet. Meta-analysis of four randomized trials (4,105 participants): rimonabant 20 mg produced 4.7 kg greater weight loss than placebo; patients were 2.5 times more likely to discontinue for depressive mood disorders and 3 times more likely for anxiety. https://doi.org/10.1016/S0140-6736(07)61721-8
+- Topol et al. (2010), Lancet. The CRESCENDO trial (18,695 patients, 42 countries) was discontinued early over regulators' concerns about suicide; serious psychiatric side effects occurred in 2.5% on rimonabant and 1.3% on placebo. Both the drug and the trial were terminated. https://doi.org/10.1016/S0140-6736(10)60935-X
+- Moreira & Crippa (2009), Braz J Psychiatry. Review: experimental evidence suggests drugs that enhance CB1 activity may have anxiolytic and antidepressant effects, with the opposite reported for CB1 antagonists. https://doi.org/10.1590/s1516-44462009000200012
