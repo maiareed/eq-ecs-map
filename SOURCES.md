@@ -44,7 +44,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ### Retina (CB1)
 
-**Copy:** Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest reports on cannabis and eye pressure, published in 1971, helped launch decades of research.
+**Copy:** Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest reports on cannabis and eye pressure was published in 1971.
 
 **Evidence label:** Human tissue & lab. Receptor locations were mapped in donated human eyes. What they do there is still being worked out.
 
