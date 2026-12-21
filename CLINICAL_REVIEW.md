@@ -228,6 +228,26 @@ This sheet lists every claim on the map next to its source, so a clinical review
 - Dobrosi et al. (2008), FASEB J. Human oil-gland cells in culture express CB2, not CB1; endocannabinoids increased their lipid production through CB2. https://doi.org/10.1096/fj.07-104877
 - Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice. https://doi.org/10.1073/pnas.0803601105
 
+## The whole picture (ring diagram)
+
+**Copy:**
+
+- The receptors: CB1 and CB2, the two receptors on the map. Think of them as locks, found on cells throughout your body.
+- The endocannabinoid system: your body makes two messengers of its own, anandamide and 2-AG, on demand. In the brain they travel backwards across the synapse to turn down incoming signals, and enzymes such as FAAH then break them down.
+- The endocannabinoidome: more than 100 related messengers and about 50 proteins, including receptors beyond CB1 and CB2 such as TRPV1 and GPR55. Most plant cannabinoids other than THC don't bind CB1 or CB2, and their targets sit out here.
+- Gut microbes: this network and the gut microbiome appear to talk to each other. Mice raised without gut bacteria show altered signaling in the brain, and restoring the bacteria reversed part of it. Early, animal-stage research.
+
+**Sources:**
+
+- Di Marzo & Piscitelli (2015), Neurotherapeutics. Definition of the endocannabinoid system and the endocannabinoidome; CB1 and CB2 are receptors for THC but not for most other plant cannabinoids. https://doi.org/10.1007/s13311-015-0374-6
+- Wilson & Nicoll (2001), Nature. On-demand release and retrograde signaling, in rodent brain tissue. https://doi.org/10.1038/35069076
+- Cravatt et al. (1996), Nature. FAAH breaks down anandamide. https://doi.org/10.1038/384083a0
+- Iannotti & Di Marzo (2021), J Endocrinol. More than 100 lipid mediators and 50 proteins; interactions with the gut microbiome. https://doi.org/10.1530/JOE-20-0444
+- Izzo & Sharkey (2010), Pharmacol Ther. Targets beyond the cannabinoid receptors, including TRPV1 and GPR55. https://doi.org/10.1016/j.pharmthera.2009.12.005
+- Manca et al. (2020), Biochim Biophys Acta. Germ-free mice and the brain endocannabinoidome. https://doi.org/10.1016/j.bbalip.2020.158786
+
+**For the reviewer:** "their targets sit out here" for non-THC plant cannabinoids is an inference from the Di Marzo & Piscitelli abstract, which says plant cannabinoids have more molecular targets than CB1 and CB2.
+
 ## Backstory cards
 
 ### In the pharmacopoeia for nearly a century

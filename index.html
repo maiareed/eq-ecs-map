@@ -656,6 +656,54 @@
   }
   .science a:hover { color: var(--cb2); border-bottom-color: var(--cb2); }
 
+  /* ---------- The whole picture: nested rings ---------- */
+
+  .whole { margin: 56px auto 0; }
+  .whole-title {
+    font-family: "Feature Deck", "Fraunces", Georgia, serif;
+    font-weight: normal;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 26px;
+  }
+  .whole-grid { display: grid; grid-template-columns: 340px 1fr; gap: 36px; align-items: center; }
+  @media (max-width: 760px) { .whole-grid { grid-template-columns: 1fr; gap: 22px; } .rings { max-width: 300px; margin: 0 auto; } }
+  .rings { width: 100%; height: auto; display: block; }
+  .ring { fill: color-mix(in srgb, var(--c) 7%, transparent); stroke: var(--c); stroke-width: 1.2; opacity: 0.45; cursor: pointer; transition: opacity 0.3s ease, fill 0.3s ease; }
+  .ring.on { opacity: 1; fill: color-mix(in srgb, var(--c) 16%, transparent); }
+  .r1, .l1 { --c: var(--cb1); }
+  .r2, .l2 { --c: var(--cb2); }
+  .r3, .l3 { --c: var(--life); }
+  .r4, .l4 { --c: var(--text-dim); }
+  .ring-label, .ring-sub { text-anchor: middle; fill: var(--c); pointer-events: none; font-family: inherit; }
+  .ring-label { font-size: 9.5px; letter-spacing: 0.12em; font-weight: 700; }
+  .ring-sub { font-size: 10px; }
+  .ring-sub.l4 { fill: var(--text-soft); }
+  .gut-link { stroke: var(--text-dim); stroke-width: 1; stroke-dasharray: 3 3; }
+  .layers { display: flex; flex-direction: column; gap: 10px; }
+  .layer {
+    display: block;
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--c);
+    background: transparent;
+    transition: background 0.3s ease;
+  }
+  .layer.on { background: color-mix(in srgb, var(--c) 9%, var(--bg-panel)); }
+  .layer-name { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--c); margin-bottom: 5px; }
+  .layer.l4 .layer-name { color: var(--text-soft); }
+  .layer-body { display: block; font-size: 13.5px; line-height: 1.7; color: var(--text-soft); font-weight: 600; }
+  .whole-science { margin: 20px 0 0; text-align: center; }
+  .whole-science ul { text-align: left; }
+  .whole-science summary { justify-content: center; }
+  .whole-science ul { max-width: 620px; margin: 12px auto 0; }
+
   /* ---------- Backstory cards ---------- */
 
   .backstory { margin: 52px auto 0; }
@@ -946,13 +994,50 @@
         <p class="welcome-eyebrow">Your body, mapped</p>
         <p class="welcome-lead">It's woven through nearly all of you.</p>
         <p class="welcome-explain">Your endocannabinoid system is a web of receptors — in your brain, organs, skin, even your bones — constantly working to keep you in balance. Below are fourteen of those places to explore.</p>
-        <p class="welcome-explain">Researchers now describe a wider network around it, the <em>endocannabinoidome</em>, which adds related messengers, enzymes and receptors beyond the two mapped here.</p>
+        <p class="welcome-explain">Researchers now describe a wider network around it, the <em>endocannabinoidome</em>, which adds related messengers, enzymes and receptors beyond the two mapped here. The whole picture is laid out below the map.</p>
         <p class="note"><span class="spark">✦</span> Your body responds to a whole spectrum of cannabinoids — CBD works gently across the system, THC adds a lighter lift, and full-spectrum formulas bring the rest (CBN, CBG, and more) to work alongside them.</p>
         <p class="prompt">Tap any glowing point to begin.</p>
       </div>
     </div>
 
   </div>
+
+  <section class="whole" aria-label="The whole picture">
+    <p class="backstory-eyebrow">The whole picture</p>
+    <h3 class="whole-title">The map shows two receptors. The system is bigger.</h3>
+    <div class="whole-grid">
+      <svg class="rings" id="rings" viewBox="0 0 340 340" role="img" aria-label="Three nested rings: receptors at the center, the endocannabinoid system around them, the endocannabinoidome around that, with the gut microbiome alongside">
+        <circle class="ring r3" data-layer="3" cx="160" cy="180" r="150"/>
+        <circle class="ring r2" data-layer="2" cx="160" cy="180" r="100"/>
+        <circle class="ring r1" data-layer="1" cx="160" cy="180" r="50"/>
+        <text class="ring-label l3" x="160" y="54">ENDOCANNABINOIDOME</text>
+        <text class="ring-label l2" x="160" y="104">ENDOCANNABINOID SYSTEM</text>
+        <text class="ring-label l1" x="160" y="176">CB1 · CB2</text>
+        <text class="ring-sub l1" x="160" y="194">receptors</text>
+        <line class="gut-link" x1="266" y1="74" x2="290" y2="50"/>
+        <circle class="ring r4" data-layer="4" cx="304" cy="36" r="30"/>
+        <text class="ring-sub l4" x="304" y="33">gut</text>
+        <text class="ring-sub l4" x="304" y="46">microbes</text>
+      </svg>
+      <div class="layers">
+        <button class="layer l1 on" data-layer="1" type="button"><span class="layer-name">The receptors</span><span class="layer-body">CB1 and CB2, the two receptors on the map above. Think of them as locks, found on cells throughout your body.</span></button>
+        <button class="layer l2" data-layer="2" type="button"><span class="layer-name">The endocannabinoid system</span><span class="layer-body">Add the keys and the cleanup crew. Your body makes two messengers of its own, anandamide and 2-AG, on demand. In the brain they travel backwards across the synapse to turn down incoming signals, and enzymes such as FAAH then break them down.</span></button>
+        <button class="layer l3" data-layer="3" type="button"><span class="layer-name">The endocannabinoidome</span><span class="layer-body">The wider family researchers now describe: more than 100 related messengers and about 50 proteins, including receptors beyond CB1 and CB2 such as TRPV1 and GPR55. Most plant cannabinoids other than THC don't bind CB1 or CB2, and their targets sit out here.</span></button>
+        <button class="layer l4" data-layer="4" type="button"><span class="layer-name">And your gut microbes</span><span class="layer-body">This network and the gut microbiome appear to talk to each other. Mice raised without gut bacteria show altered signaling in the brain, and restoring the bacteria reversed part of it. This is early, animal-stage research.</span></button>
+      </div>
+    </div>
+    <details class="science whole-science">
+      <summary>The science <span class="chev">›</span></summary>
+      <ul>
+            <li><a href="https://doi.org/10.1007/s13311-015-0374-6" target="_blank" rel="noopener">Di Marzo &amp; Piscitelli (2015), Neurotherapeutics. Defines the endocannabinoid system as CB1 and CB2, the endocannabinoids anandamide and 2-AG, and their metabolic enzymes, then reviews the wider &ldquo;endocannabinoidome&rdquo; and how plant cannabinoids interact with it. CB1 and CB2 are receptors for THC but not for most other plant cannabinoids.</a></li>
+            <li><a href="https://doi.org/10.1038/35069076" target="_blank" rel="noopener">Wilson &amp; Nicoll (2001), Nature. Neurons release endocannabinoids on demand, and these signal backwards across the synapse to turn down incoming signals (shown in rodent brain tissue).</a></li>
+            <li><a href="https://doi.org/10.1038/384083a0" target="_blank" rel="noopener">Cravatt et al. (1996), Nature. Identifies the enzyme FAAH, which breaks down anandamide.</a></li>
+            <li><a href="https://doi.org/10.1530/JOE-20-0444" target="_blank" rel="noopener">Iannotti &amp; Di Marzo (2021), J Endocrinol. Review: the endocannabinoidome comprises more than 100 lipid mediators and 50 proteins, with emerging functional interactions with the gut microbiome.</a></li>
+            <li><a href="https://doi.org/10.1016/j.pharmthera.2009.12.005" target="_blank" rel="noopener">Izzo &amp; Sharkey (2010), Pharmacol Ther. Lists targets beyond the cannabinoid receptors, including TRPV1, PPAR-alpha, GPR55 and GPR119.</a></li>
+            <li><a href="https://doi.org/10.1016/j.bbalip.2020.158786" target="_blank" rel="noopener">Manca et al. (2020), Biochim Biophys Acta. Germ-free mice show altered endocannabinoidome signaling in the brain; reintroducing gut microbiota reversed part of the change.</a></li>
+      </ul>
+    </details>
+  </section>
 
   <section class="backstory" aria-label="Backstory">
     <p class="backstory-eyebrow">Two pieces of the backstory</p>
@@ -1251,6 +1336,17 @@
       }
     });
   });
+
+  // "whole picture" rings: tapping a ring or its card highlights the pair
+  (function () {
+    const parts = document.querySelectorAll('.whole [data-layer]');
+    function pick(n) { parts.forEach(el => el.classList.toggle('on', el.dataset.layer === n)); }
+    parts.forEach(el => {
+      el.addEventListener('click', () => pick(el.dataset.layer));
+      el.addEventListener('mouseenter', () => pick(el.dataset.layer));
+    });
+    pick('1');
+  })();
 </script>
 </body>
 </html>
