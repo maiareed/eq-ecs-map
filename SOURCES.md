@@ -12,15 +12,15 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ## Introduction
 
-**Claim:** It's quietly at work on your mood, sleep, pain, and stress. Scientists only cloned its first receptor in 1990, and most doctors still train with little or no teaching on it.
+**Claim:** It's quietly at work on your mood, sleep, pain, and stress. Scientists only cloned its first receptor in 1990, and most medical schools still teach little or nothing about cannabis.
 
 - Matsuda et al. (1990), Nature. The first cloning of a cannabinoid receptor (CB1). https://doi.org/10.1038/346561a0
 - Kesner & Lovinger (2020), Front Mol Neurosci. Review of the endocannabinoid system's role in sleep, from human and rodent research. https://doi.org/10.3389/fnmol.2020.00125
-- Evanoff et al. (2017), Drug & Alcohol Dependence. Survey of U.S. medical education on medical marijuana. https://pubmed.ncbi.nlm.nih.gov/28892720/
+- Evanoff et al. (2017), Drug & Alcohol Dependence. Only 9% of U.S. medical school curricula documented content on medical marijuana; two-thirds of deans said graduates were not at all prepared to prescribe it, and 85% of residents surveyed at one university (Washington University in St. Louis) reported no education on it. https://pubmed.ncbi.nlm.nih.gov/28892720/
 - Cristino, Bisogno & Di Marzo (2020), Nat Rev Neurol. The expanded endocannabinoid system, known as the endocannabinoidome. https://doi.org/10.1038/s41582-019-0284-z
 - McPartland et al. (2006), Gene. Evolutionary origins of the system. https://pubmed.ncbi.nlm.nih.gov/16434153/
 
-**Welcome note:** THC binds CB1 and CB2 directly. CBD and most other plant cannabinoids don't. They work through the wider network, one reason a full-spectrum product may act differently from THC alone.
+**Welcome note:** THC switches on CB1 and CB2 directly. CBD and most other plant cannabinoids don't. They work in other ways, many of them through the wider network, one reason a full-spectrum product may act differently from THC alone.
 
 - Di Marzo & Piscitelli (2015), Neurotherapeutics. CB1 and CB2 are receptors for THC but not for most other plant cannabinoids, which have other molecular targets. https://doi.org/10.1007/s13311-015-0374-6
 - Laprairie et al. (2015), Br J Pharmacol. CBD as a negative allosteric modulator of CB1. https://doi.org/10.1111/bph.13250
@@ -44,7 +44,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ### Retina (CB1)
 
-**Copy:** Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest clinical reports on cannabis, published in 1971, looked at its effect on eye pressure.
+**Copy:** Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest reports on cannabis and eye pressure was published in 1971.
 
 **Evidence label:** Human tissue & lab. Receptor locations were mapped in donated human eyes. What they do there is still being worked out.
 
@@ -134,7 +134,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Copy:** CB2 is the receptor of your immune system. In human immune tissue it is 10 to 100 times more abundant than CB1, with B cells and natural killer cells carrying the most. In lab studies, activating CB2 dials inflammatory signals down. Think dimmer switch more than off switch.
 
-**Evidence label:** Human tissue & lab. Receptor counts come from human immune cells. Anti-inflammatory effects were shown in human blood cells and in mice.
+**Evidence label:** Human tissue & lab. Receptor gene activity was measured in human immune cells. Anti-inflammatory effects were shown in human blood cells and in mice.
 
 **Endocannabinoid tone:** Compounds in echinacea (purple coneflower) bind and activate CB2, the first plant compounds outside cannabis shown to act this way.
 
@@ -147,9 +147,9 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ### Spleen (CB2)
 
-**Copy:** Your spleen filters your blood and houses a large share of your immune cells. It is also where CB2 was first found, in 1993. In human tissue, CB2 is as abundant in the spleen as CB1 is in the brain.
+**Copy:** Your spleen filters your blood and houses a large share of your immune cells. It is also where CB2 was first mapped in the body, in 1993. In human tissue, CB2 is as abundant in the spleen as CB1 is in the brain.
 
-**Evidence label:** Human tissue & lab. Receptor levels were measured in human tissue. What CB2 does in the spleen day to day is less studied.
+**Evidence label:** Human tissue & lab. Receptor gene activity was measured in human tissue. What CB2 does in the spleen day to day is less studied.
 
 **Endocannabinoid tone:** Chronic stress wears this system down. Across animal studies, long-term stress reliably reduced CB1 receptors in the brain.
 
@@ -192,13 +192,13 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human + animal. A review of anatomical and drug studies. Most treatment findings are preclinical.
 
-**Endocannabinoid tone:** Probiotics can reach these receptors. In one study, oral Lactobacillus strains switched on cannabinoid receptors in the cells lining the gut and eased gut pain.
+**Endocannabinoid tone:** Gut bacteria may reach these receptors too. In rodents, an oral Lactobacillus strain switched on cannabinoid receptors in the gut lining and eased gut pain.
 
 **Sources:**
 
 - Izzo & Sharkey (2010), Pharmacol Ther. Review: the endocannabinoid system is distributed throughout the gut (enteric nerves, lining and immune cells) and regulates motility, nausea, visceral sensation and inflammation. https://doi.org/10.1016/j.pharmthera.2009.12.005
 - Wright, Duncan & Sharkey (2008), Br J Pharmacol. Review of CB2 receptors in the gastrointestinal tract: roles in regulating abnormal motility, intestinal inflammation and visceral sensitivity, alongside CB1. https://doi.org/10.1038/sj.bjp.0707486
-- Rousseaux et al. (2007), Nat Med. Oral Lactobacillus strains induced cannabinoid and opioid receptor expression in intestinal epithelial cells and reduced gut pain. https://doi.org/10.1038/nm1521
+- Rousseaux et al. (2007), Nat Med. In rodents, oral Lactobacillus induced cannabinoid and opioid receptor expression in intestinal epithelial cells and reduced gut pain. https://doi.org/10.1038/nm1521
 
 ### Bones (CB2)
 
@@ -254,13 +254,14 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ### In the pharmacopoeia for nearly a century
 
-**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. In 1937 the Marihuana Tax Act, backed by Federal Bureau of Narcotics commissioner Harry Anslinger, placed a tax on every cannabis transaction, physicians' included. The American Medical Association opposed the Act. Cannabis left the list in 1942. The receptors that explain its effects were not found until 1990.
+**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. In 1937 the Marihuana Tax Act, backed by Federal Bureau of Narcotics commissioner Harry Anslinger, placed a tax on every cannabis transaction, physicians' included. The American Medical Association opposed the Act. Cannabis left the list in 1942. The receptors that explain its effects were not identified until 1988.
 
 **Sources:**
 
 - Stasiłowicz et al. (2021), Int J Mol Sci. Review: cannabis was first included in the United States Pharmacopoeia in 1851, as an analgesic, anticonvulsant and hypnotic. https://doi.org/10.3390/ijms22020778
 - Sinclair et al. (2023), Drugs. Review: cannabis was removed from the United States Pharmacopoeia in 1942. https://doi.org/10.1007/s40265-023-01951-z
 - Andreae et al. (2016), Am J Bioeth. History of the 1937 Marijuana Tax Act: Anslinger's role, the tax on each transaction including physicians', and the American Medical Association's opposition. https://doi.org/10.1080/15265161.2016.1145282
+- Devane et al. (1988), Mol Pharmacol. The first characterization of a cannabinoid receptor, in rat brain. https://pubmed.ncbi.nlm.nih.gov/2848184/
 
 ### What happened when a drug switched CB1 off
 
