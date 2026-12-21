@@ -9,7 +9,6 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 - Every citation was looked up on PubMed in December 2026 and its abstract read against the claim it supports.
 - Open-access full text was read where the claim needed it: Sultan et al. (2018) for the heart point, and the two reviews behind the pharmacopoeia dates.
 - One paper has no abstract on PubMed: Hepler & Frank (1971). Its title, journal and year were confirmed.
-- Four "Beyond cannabinoids" tips are general wellness statements and carry no citation: Retina, Skin · CB1, Liver, Pancreas.
 
 ## Introduction
 
@@ -34,7 +33,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human + animal. Receptor maps come from human and animal brain tissue. The CBD finding is from cell studies.
 
-**Lifestyle tip:** Your body makes its own cannabinoids, and exercise raises them. In human studies a hard run did it, while an easy walk did not.
+**Endocannabinoid tone:** Exercise raises your body's own cannabinoids. In human studies a hard run did it, while an easy walk did not.
 
 **Sources:**
 
@@ -49,12 +48,14 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human tissue & lab. Receptor locations were mapped in donated human eyes. What they do there is still being worked out.
 
-**Lifestyle tip:** Like the rest of you, your eyes run on a daily clock. Daylight in the morning and real darkness at night help keep it on time.
+**Endocannabinoid tone:** Your endocannabinoid levels keep a daily clock. In healthy adults, 2-AG ran nearly three times higher in the early afternoon than in mid-sleep, and short sleep distorted that rhythm.
 
 **Sources:**
 
 - Straiker et al. (1999), Invest Ophthalmol Vis Sci. CB1 receptors are found across the human retina, including photoreceptors, and in the eye structures that regulate pressure. https://pubmed.ncbi.nlm.nih.gov/10476817/
 - Hepler & Frank (1971), JAMA. The early report on marijuana smoking and intraocular pressure. https://pubmed.ncbi.nlm.nih.gov/5109652/
+- Hanlon et al. (2015), J Clin Endocrinol Metab. In healthy adults, circulating 2-AG follows a circadian rhythm: lowest around mid-sleep, peaking in early to mid-afternoon at nearly three times the overnight low. https://doi.org/10.1210/jc.2014-3455
+- Hanlon et al. (2016), Sleep. Randomized crossover study: four nights of restricted sleep (4.5 h) amplified the daily 2-AG rhythm and delayed and extended its peak, alongside increased hunger. https://doi.org/10.5665/sleep.5546
 
 ### Heart (CB1)
 
@@ -62,14 +63,14 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human studies. Pooled human trials of THC alone, for heart rate only. The CBD analysis draws mostly on animal studies.
 
-**Lifestyle tip:** Slow breathing, under ten breaths a minute, raises heart rate variability, a marker of a nervous system at rest.
+**Endocannabinoid tone:** In an observational study, a 4-day meditation retreat was followed by higher endocannabinoid levels, alongside lower anxiety and depression scores.
 
 **Sources:**
 
 - Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies of THC alone (mixtures with other cannabis extracts were excluded): acute THC raised heart rate in humans by about 8 bpm, dose-dependently, and lowered heart rate and blood pressure in animals. The authors also cite research in which CBD inhibited THC-induced tachycardia in humans. https://doi.org/10.3390/ph11010013
 - Sultan et al. (2017), Front Pharmacol. Meta-analysis of 25 studies across six species: CBD had no effect on heart rate or blood pressure under resting conditions and reduced the rise in both under stress. https://doi.org/10.3389/fphar.2017.00081
 - Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
-- Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety. https://doi.org/10.3389/fnhum.2018.00353
+- Sadhasivam et al. (2020), Evid Based Complement Alternat Med. Observational study of a 4-day meditation retreat: endocannabinoid levels increased, and depression and anxiety scores decreased. https://doi.org/10.1155/2020/8438272
 
 ### Lungs (CB1)
 
@@ -77,13 +78,13 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Animal studies. Rodent studies. The human picture is mixed.
 
-**Lifestyle tip:** Slow, unhurried breathing has a calming effect of its own. Studies link it to more relaxation and less anxiety.
+**Endocannabinoid tone:** Thirty minutes of choir singing raised anandamide by 42% in a small study of women around age 60. Mood improved too.
 
 **Sources:**
 
 - Calignano et al. (2000), Nature. In rodents, anandamide acting on CB1 receptors on airway nerves inhibited irritant-evoked cough and bronchospasm, and caused bronchospasm when vagal tone was removed. https://doi.org/10.1038/35040576
 - Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
-- Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety. https://doi.org/10.3389/fnhum.2018.00353
+- Stone et al. (2018), Front Behav Neurosci. Nine women (mean age 61) from a choir: 30 minutes of singing raised plasma anandamide by 42%, PEA by 53% and OEA by 34%, and improved mood. https://doi.org/10.3389/fnbeh.2018.00269
 
 ### Spinal Cord (CB1)
 
@@ -91,12 +92,12 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Animal studies. Mapped in animal pain models. Human pain trials are a separate body of evidence.
 
-**Lifestyle tip:** Exercise brings its own pain relief, and this system may be part of the reason. A 50-minute run or ride activated it in a small human study.
+**Endocannabinoid tone:** PEA, a fatty acid amide your body makes as a close relative of anandamide, reduced chronic pain scores across 11 double-blind trials when taken as a supplement.
 
 **Sources:**
 
 - Palazzo et al. (2010), Pharmaceuticals. Review of how cannabinoid receptors drive the descending pain-inhibiting pathway from brainstem to spinal cord, drawn from animal pain models. https://doi.org/10.3390/ph3082661
-- Sparling et al. (2003), Neuroreport. Fifty minutes of moderate running or cycling activated the endocannabinoid system in trained men; proposed as a mechanism for exercise-induced pain relief. https://doi.org/10.1097/00001756-200312020-00015
+- Lang-Illievich et al. (2023), Nutrients. Meta-analysis of 11 double-blind randomized trials (774 patients): palmitoylethanolamide (PEA), a naturally occurring fatty acid amide, reduced chronic pain scores relative to comparators. https://doi.org/10.3390/nu15061350
 
 ### Reproductive System (CB1)
 
@@ -104,7 +105,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human + animal. Hormone and anandamide levels were measured in women. The response-by-phase findings are from rodents.
 
-**Lifestyle tip:** This system depends on dietary fat. In mice, a diet short on omega-3s left CB1 receptors in the brain unable to signal properly.
+**Endocannabinoid tone:** This system depends on dietary fat. In mice, a diet short on omega-3s left CB1 receptors in the brain unable to signal properly.
 
 **Sources:**
 
@@ -120,13 +121,14 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human tissue & lab. Human skin samples and follicles grown in the lab, so real-world effects are unproven.
 
-**Lifestyle tip:** Your skin reflects your general health. Sleep and sun protection both show up there.
+**Endocannabinoid tone:** PEA also works at the skin. In an uncontrolled study of 2,456 people with eczema, a cream containing it was followed by a 59% drop in symptom scores, itch included.
 
 **Sources:**
 
 - Bíró et al. (2009), Trends Pharmacol Sci. Review of the skin's own endocannabinoid system and its role in cell growth, oil glands, hair follicles and immune balance. https://doi.org/10.1016/j.tips.2009.05.004
 - Ständer et al. (2005), J Dermatol Sci. In human skin, CB1 and CB2 are found on nerve fibers, mast cells, keratinocytes, hair follicles and oil glands, in complementary patterns. https://doi.org/10.1016/j.jdermsci.2005.01.007
 - Telek et al. (2007), FASEB J. In cultured human hair follicles, anandamide and THC inhibited hair growth through CB1. https://doi.org/10.1096/fj.06-7689com
+- Eberlein et al. (2008), J Eur Acad Dermatol Venereol. Uncontrolled observational study of 2,456 patients with atopic eczema using a cream containing PEA: combined symptom scores fell by 58.6%, with reduced itch. https://doi.org/10.1111/j.1468-3083.2007.02351.x
 
 ### Immune System (CB2)
 
@@ -134,14 +136,14 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human tissue & lab. Receptor counts come from human immune cells. Anti-inflammatory effects were shown in human blood cells and in mice.
 
-**Lifestyle tip:** Sleep shapes your immune system. In one study, sleeping the night after a vaccination produced a stronger, longer-lasting antibody response.
+**Endocannabinoid tone:** Compounds in echinacea (purple coneflower) bind and activate CB2, the first plant compounds outside cannabis shown to act this way.
 
 **Sources:**
 
 - Munro, Thomas & Abu-Shaar (1993), Nature. The cloning of CB2, a cannabinoid receptor absent from the brain and expressed in immune cells of the spleen. https://doi.org/10.1038/365061a0
 - Galiègue et al. (1995), Eur J Biochem. In human tissue, CB2 is 10 to 100 times more abundant than CB1 in immune tissue; CB2 in spleen and tonsils matches CB1 levels in the brain. CB1 is also detected in heart, lung, uterus and ovary. https://doi.org/10.1111/j.1432-1033.1995.tb20780.x
 - Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice. https://doi.org/10.1073/pnas.0803601105
-- Besedovsky, Lange & Born (2012), Pflügers Arch. Review: sleep regulates immune function; sleep after hepatitis A vaccination increased antigen-specific T cells and antibody levels. https://doi.org/10.1007/s00424-011-1044-0
+- Gertsch, Raduner & Altmann (2006), J Recept Signal Transduct Res. Review: N-alkyl amides from echinacea (purple coneflower) specifically engage and activate CB2 receptors. https://doi.org/10.1080/10799890600942674
 
 ### Spleen (CB2)
 
@@ -149,7 +151,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human tissue & lab. Receptor levels were measured in human tissue. What CB2 does in the spleen day to day is less studied.
 
-**Lifestyle tip:** Chronic stress wears this system down. Across animal studies, long-term stress reliably reduced CB1 receptors in the brain.
+**Endocannabinoid tone:** Chronic stress wears this system down. Across animal studies, long-term stress reliably reduced CB1 receptors in the brain.
 
 **Sources:**
 
@@ -163,12 +165,13 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human + animal. Human liver biopsies for CB2. The fat-production findings are from mice.
 
-**Lifestyle tip:** Going easy on alcohol is the most direct favor you can do your liver.
+**Endocannabinoid tone:** Diet moves this system. In an 8-week trial, a Mediterranean diet lowered circulating anandamide and shifted related messengers in overweight adults, independent of weight change.
 
 **Sources:**
 
 - Osei-Hyiaman et al. (2005), J Clin Invest. In mice, CB1 activation in the liver increased fatty acid synthesis; a high-fat diet raised liver anandamide and CB1 density. https://doi.org/10.1172/JCI23057
 - Julien et al. (2005), Gastroenterology. CB2 was not detected in normal human liver and was strongly upregulated in cirrhosis; it showed antifibrogenic effects in cells and mice. https://doi.org/10.1053/j.gastro.2004.12.050
+- Tagliamonte et al. (2021), Eur J Nutr. Eight-week randomized trial in 82 overweight and obese adults: a Mediterranean diet lowered plasma anandamide, raised the OEA/PEA ratio and increased gut Akkermansia, independent of weight change. https://doi.org/10.1007/s00394-021-02538-8
 
 ### Pancreas (CB1 + CB2)
 
@@ -176,11 +179,12 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human tissue & lab. Human islet cells studied outside the body.
 
-**Lifestyle tip:** Meals with protein and fiber lead to gentler blood sugar swings than refined carbs alone.
+**Endocannabinoid tone:** Gut bacteria feed into it. In mice, the bacterium Akkermansia raised endocannabinoid levels in the gut and reversed diet-induced insulin resistance, and prebiotic fiber restored its numbers.
 
 **Sources:**
 
 - Bermúdez-Silva et al. (2008), Diabetologia. Human islets express CB1 and CB2; in vitro, CB1 stimulation enhanced insulin and glucagon secretion and CB2 stimulation lowered insulin secretion. https://doi.org/10.1007/s00125-007-0890-y
+- Everard et al. (2013), PNAS. In mice, Akkermansia muciniphila reversed diet-induced insulin resistance and increased intestinal endocannabinoid levels; prebiotic feeding normalized its abundance. https://doi.org/10.1073/pnas.1219451110
 
 ### Gut (CB1 + CB2)
 
@@ -188,13 +192,13 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human + animal. A review of anatomical and drug studies. Most treatment findings are preclinical.
 
-**Lifestyle tip:** In a 17-week human trial, a diet high in fermented foods increased gut microbe diversity and lowered markers of inflammation.
+**Endocannabinoid tone:** Probiotics can reach these receptors. In one study, oral Lactobacillus strains switched on cannabinoid receptors in the cells lining the gut and eased gut pain.
 
 **Sources:**
 
 - Izzo & Sharkey (2010), Pharmacol Ther. Review: the endocannabinoid system is distributed throughout the gut (enteric nerves, lining and immune cells) and regulates motility, nausea, visceral sensation and inflammation. https://doi.org/10.1016/j.pharmthera.2009.12.005
 - Wright, Duncan & Sharkey (2008), Br J Pharmacol. Review of CB2 receptors in the gastrointestinal tract: roles in regulating abnormal motility, intestinal inflammation and visceral sensitivity, alongside CB1. https://doi.org/10.1038/sj.bjp.0707486
-- Wastyk et al. (2021), Cell. Seventeen-week randomized trial in healthy adults: a high-fermented-food diet increased gut microbiota diversity and decreased inflammatory markers. https://doi.org/10.1016/j.cell.2021.06.019
+- Rousseaux et al. (2007), Nat Med. Oral Lactobacillus strains induced cannabinoid and opioid receptor expression in intestinal epithelial cells and reduced gut pain. https://doi.org/10.1038/nm1521
 
 ### Bones (CB2)
 
@@ -202,13 +206,14 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human + animal. Mouse studies for the mechanism. Human genetic association studies for bone density.
 
-**Lifestyle tip:** Exercise helps protect bone after menopause. A review of 43 trials found a small but real benefit, clearest with strength training and mixed programs.
+**Endocannabinoid tone:** Strength work does double duty. Three minutes of static strength exercise raised anandamide and 2-AG in young adults, and strength training shows the clearest bone benefit after menopause.
 
 **Sources:**
 
 - Ofek et al. (2006), PNAS. Mice lacking CB2 show accelerated age-related bone loss; CB2 is expressed in the cells that form and resorb bone. https://doi.org/10.1073/pnas.0504187103
 - Karsak et al. (2005), Hum Mol Genet. Variants in the CB2 gene (CNR2) were associated with postmenopausal osteoporosis in a human case-control study. https://doi.org/10.1093/hmg/ddi370
 - Bab & Zimmer (2008), Br J Pharmacol. Review: bone cells make endocannabinoids and express CB2; CNR2 variants in women are associated with low bone mineral density. https://doi.org/10.1038/sj.bjp.0707593
+- Koltyn et al. (2014), J Pain. In 58 young adults, three minutes of isometric exercise raised circulating anandamide, 2-AG, OEA and PEA and reduced pain sensitivity. https://doi.org/10.1016/j.jpain.2014.09.006
 - Howe et al. (2011), Cochrane Database Syst Rev. Forty-three trials in postmenopausal women: exercise had a small but significant effect on bone density, strongest for resistance training (hip) and combined programs (spine). https://doi.org/10.1002/14651858.CD000333.pub2
 
 ### Skin · CB2 (CB2)
@@ -217,7 +222,7 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 **Evidence label:** Human tissue & lab. Human skin samples and cells grown in the lab.
 
-**Lifestyle tip:** Beta-caryophyllene, a compound in many common spices and food plants, binds CB2 directly. Your spice rack, talking to your ECS.
+**Endocannabinoid tone:** Beta-caryophyllene, a compound in many common spices and food plants, binds CB2 directly. Your spice rack, talking to your ECS.
 
 **Sources:**
 
@@ -249,13 +254,13 @@ A reference sheet for the map. It lists every claim on the page next to the rese
 
 ### In the pharmacopoeia for nearly a century
 
-**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. Its exit was political. In 1937 Harry Anslinger, head of the Federal Bureau of Narcotics, took sensational newspaper stories to Congress and won the Marihuana Tax Act, over the objection of the American Medical Association. The Act taxed every cannabis transaction, physicians' included, and in 1942 cannabis left the list. The receptors that explain its effects were not found until 1990.
+**Copy:** Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. In 1937 the Marihuana Tax Act, backed by Federal Bureau of Narcotics commissioner Harry Anslinger, placed a tax on every cannabis transaction, physicians' included. The American Medical Association opposed the Act. Cannabis left the list in 1942. The receptors that explain its effects were not found until 1990.
 
 **Sources:**
 
 - Stasiłowicz et al. (2021), Int J Mol Sci. Review: cannabis was first included in the United States Pharmacopoeia in 1851, as an analgesic, anticonvulsant and hypnotic. https://doi.org/10.3390/ijms22020778
 - Sinclair et al. (2023), Drugs. Review: cannabis was removed from the United States Pharmacopoeia in 1942. https://doi.org/10.1007/s40265-023-01951-z
-- Andreae et al. (2016), Am J Bioeth. Anslinger presented sensationalized newspaper clippings as proof of marijuana's harms; the 1937 Marijuana Tax Act taxed each transaction, including physicians'; the American Medical Association disapproved, and its consultant Dr. Woodward testified against the evidence used to support the Act. https://doi.org/10.1080/15265161.2016.1145282
+- Andreae et al. (2016), Am J Bioeth. History of the 1937 Marijuana Tax Act: Anslinger's role, the tax on each transaction including physicians', and the American Medical Association's opposition. https://doi.org/10.1080/15265161.2016.1145282
 
 ### What happened when a drug switched CB1 off
 

@@ -32,7 +32,7 @@
     --line: #e6e0d4;
     --cb1: #75415d;   /* plum — brain & nerves */
     --cb2: #ab8c52;   /* gold — immune & body */
-    --life: #7f7a48;  /* olive — lifestyle / beyond cannabinoids */
+    --life: #7f7a48;  /* olive — endocannabinoid tone */
   }
 
   /* dark variables, shared by the manual toggle and the system-preference fallback */
@@ -751,7 +751,7 @@
   }
   .methodology em { font-style: normal; color: var(--cb2); }
 
-  /* "Beyond cannabinoids" — the honest lifestyle lever for this organ */
+  /* "Endocannabinoid tone": other researched ways this system is influenced */
   .beyond {
     display: flex;
     gap: 12px;
@@ -1047,13 +1047,13 @@
       <article class="back-card">
         <p class="back-label">History</p>
         <h3>In the pharmacopoeia for nearly a century</h3>
-        <p class="back-body">Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. Its exit was political. In 1937 Harry Anslinger, head of the Federal Bureau of Narcotics, took sensational newspaper stories to Congress and won the Marihuana Tax Act, over the objection of the American Medical Association. The Act taxed every cannabis transaction, physicians' included, and in 1942 cannabis left the list. The receptors that explain its effects were not found until 1990.</p>
+        <p class="back-body">Cannabis entered the United States Pharmacopoeia, the country's official list of medicines, in the 1850s. Doctors used it for pain, seizures and sleep. In 1937 the Marihuana Tax Act, backed by Federal Bureau of Narcotics commissioner Harry Anslinger, placed a tax on every cannabis transaction, physicians' included. The American Medical Association opposed the Act. Cannabis left the list in 1942. The receptors that explain its effects were not found until 1990.</p>
         <details class="science">
           <summary>The science <span class="chev">›</span></summary>
           <ul>
             <li><a href="https://doi.org/10.3390/ijms22020778" target="_blank" rel="noopener">Stasiłowicz et al. (2021), Int J Mol Sci. Review: cannabis was first included in the United States Pharmacopoeia in 1851, as an analgesic, anticonvulsant and hypnotic.</a></li>
             <li><a href="https://doi.org/10.1007/s40265-023-01951-z" target="_blank" rel="noopener">Sinclair et al. (2023), Drugs. Review: cannabis was removed from the United States Pharmacopoeia in 1942.</a></li>
-            <li><a href="https://doi.org/10.1080/15265161.2016.1145282" target="_blank" rel="noopener">Andreae et al. (2016), Am J Bioeth. Anslinger presented sensationalized newspaper clippings as proof of marijuana's harms; the 1937 Marijuana Tax Act taxed each transaction, including physicians'; the American Medical Association disapproved, and its consultant Dr. Woodward testified against the evidence used to support the Act.</a></li>
+            <li><a href="https://doi.org/10.1080/15265161.2016.1145282" target="_blank" rel="noopener">Andreae et al. (2016), Am J Bioeth. History of the 1937 Marijuana Tax Act: Anslinger's role, the tax on each transaction including physicians', and the American Medical Association's opposition.</a></li>
           </ul>
         </details>
       </article>
@@ -1100,10 +1100,19 @@
     hepler: { cite: "Hepler &amp; Frank (1971), JAMA. The early report on marijuana smoking and intraocular pressure.", href: pm("5109652") },
     sultan: { cite: "Sultan et al. (2018), Pharmaceuticals. Meta-analysis of 31 studies of THC alone (mixtures with other cannabis extracts were excluded): acute THC raised heart rate in humans by about 8 bpm, dose-dependently, and lowered heart rate and blood pressure in animals. The authors also cite research in which CBD inhibited THC-induced tachycardia in humans.", href: doi("10.3390/ph11010013") },
     sultancbd: { cite: "Sultan et al. (2017), Front Pharmacol. Meta-analysis of 25 studies across six species: CBD had no effect on heart rate or blood pressure under resting conditions and reduced the rise in both under stress.", href: doi("10.3389/fphar.2017.00081") },
-    zaccaro: { cite: "Zaccaro et al. (2018), Front Hum Neurosci. Systematic review: slow breathing (under 10 breaths a minute) increases heart rate variability and is linked to more relaxation and less anxiety.", href: doi("10.3389/fnhum.2018.00353") },
+    sadhasivam: { cite: "Sadhasivam et al. (2020), Evid Based Complement Alternat Med. Observational study of a 4-day meditation retreat: endocannabinoid levels increased, and depression and anxiety scores decreased.", href: doi("10.1155/2020/8438272") },
+    stone: { cite: "Stone et al. (2018), Front Behav Neurosci. Nine women (mean age 61) from a choir: 30 minutes of singing raised plasma anandamide by 42%, PEA by 53% and OEA by 34%, and improved mood.", href: doi("10.3389/fnbeh.2018.00269") },
+    hanlon15: { cite: "Hanlon et al. (2015), J Clin Endocrinol Metab. In healthy adults, circulating 2-AG follows a circadian rhythm: lowest around mid-sleep, peaking in early to mid-afternoon at nearly three times the overnight low.", href: doi("10.1210/jc.2014-3455") },
+    hanlon16: { cite: "Hanlon et al. (2016), Sleep. Randomized crossover study: four nights of restricted sleep (4.5 h) amplified the daily 2-AG rhythm and delayed and extended its peak, alongside increased hunger.", href: doi("10.5665/sleep.5546") },
+    lang: { cite: "Lang-Illievich et al. (2023), Nutrients. Meta-analysis of 11 double-blind randomized trials (774 patients): palmitoylethanolamide (PEA), a naturally occurring fatty acid amide, reduced chronic pain scores relative to comparators.", href: doi("10.3390/nu15061350") },
+    eberlein: { cite: "Eberlein et al. (2008), J Eur Acad Dermatol Venereol. Uncontrolled observational study of 2,456 patients with atopic eczema using a cream containing PEA: combined symptom scores fell by 58.6%, with reduced itch.", href: doi("10.1111/j.1468-3083.2007.02351.x") },
+    gertsch06: { cite: "Gertsch, Raduner &amp; Altmann (2006), J Recept Signal Transduct Res. Review: N-alkyl amides from echinacea (purple coneflower) specifically engage and activate CB2 receptors.", href: doi("10.1080/10799890600942674") },
+    tagliamonte: { cite: "Tagliamonte et al. (2021), Eur J Nutr. Eight-week randomized trial in 82 overweight and obese adults: a Mediterranean diet lowered plasma anandamide, raised the OEA/PEA ratio and increased gut Akkermansia, independent of weight change.", href: doi("10.1007/s00394-021-02538-8") },
+    everard: { cite: "Everard et al. (2013), PNAS. In mice, Akkermansia muciniphila reversed diet-induced insulin resistance and increased intestinal endocannabinoid levels; prebiotic feeding normalized its abundance.", href: doi("10.1073/pnas.1219451110") },
+    rousseaux: { cite: "Rousseaux et al. (2007), Nat Med. Oral Lactobacillus strains induced cannabinoid and opioid receptor expression in intestinal epithelial cells and reduced gut pain.", href: doi("10.1038/nm1521") },
+    koltyn: { cite: "Koltyn et al. (2014), J Pain. In 58 young adults, three minutes of isometric exercise raised circulating anandamide, 2-AG, OEA and PEA and reduced pain sensitivity.", href: doi("10.1016/j.jpain.2014.09.006") },
     calignano: { cite: "Calignano et al. (2000), Nature. In rodents, anandamide acting on CB1 receptors on airway nerves inhibited irritant-evoked cough and bronchospasm, and caused bronchospasm when vagal tone was removed.", href: doi("10.1038/35040576") },
     palazzo: { cite: "Palazzo et al. (2010), Pharmaceuticals. Review of how cannabinoid receptors drive the descending pain-inhibiting pathway from brainstem to spinal cord, drawn from animal pain models.", href: doi("10.3390/ph3082661") },
-    sparling: { cite: "Sparling et al. (2003), Neuroreport. Fifty minutes of moderate running or cycling activated the endocannabinoid system in trained men; proposed as a mechanism for exercise-induced pain relief.", href: doi("10.1097/00001756-200312020-00015") },
     cui: { cite: "Cui et al. (2017), Iran J Basic Med Sci. Plasma anandamide peaks at ovulation, is lowest in the luteal phase, and correlates with estradiol, FSH and LH.", href: doi("10.22038/IJBMS.2017.9488") },
     eltalatini: { cite: "El-Talatini et al. (2010), Fertil Steril. An independent cohort with the same pattern: peak anandamide at ovulation, positively correlated with estradiol.", href: doi("10.1016/j.fertnstert.2008.12.033") },
     kim: { cite: "Kim et al. (2023), Prog Mol Biol Transl Sci. Review of rodent studies: estradiol modulates endocannabinoid signaling, and responses to cannabinoids vary across the estrus cycle.", href: doi("10.1016/bs.pmbts.2022.06.010") },
@@ -1115,47 +1124,45 @@
     dobrosi: { cite: "Dobrosi et al. (2008), FASEB J. Human oil-gland cells in culture express CB2, not CB1; endocannabinoids increased their lipid production through CB2.", href: doi("10.1096/fj.07-104877") },
     munro: { cite: "Munro, Thomas &amp; Abu-Shaar (1993), Nature. The cloning of CB2, a cannabinoid receptor absent from the brain and expressed in immune cells of the spleen.", href: doi("10.1038/365061a0") },
     gertsch: { cite: "Gertsch et al. (2008), PNAS. Beta-caryophyllene, common in spice and food plants, selectively binds and activates CB2; it reduced inflammatory signaling in human blood cells and inflammation in mice.", href: doi("10.1073/pnas.0803601105") },
-    besedovsky: { cite: "Besedovsky, Lange &amp; Born (2012), Pflügers Arch. Review: sleep regulates immune function; sleep after hepatitis A vaccination increased antigen-specific T cells and antibody levels.", href: doi("10.1007/s00424-011-1044-0") },
     morena: { cite: "Morena et al. (2016), Neuropsychopharmacology. Review: in animal studies, chronic stress reliably reduces CB1 receptors in almost every brain region examined.", href: doi("10.1038/npp.2015.166") },
     osei: { cite: "Osei-Hyiaman et al. (2005), J Clin Invest. In mice, CB1 activation in the liver increased fatty acid synthesis; a high-fat diet raised liver anandamide and CB1 density.", href: doi("10.1172/JCI23057") },
     julien: { cite: "Julien et al. (2005), Gastroenterology. CB2 was not detected in normal human liver and was strongly upregulated in cirrhosis; it showed antifibrogenic effects in cells and mice.", href: doi("10.1053/j.gastro.2004.12.050") },
     bermudez: { cite: "Bermúdez-Silva et al. (2008), Diabetologia. Human islets express CB1 and CB2; in vitro, CB1 stimulation enhanced insulin and glucagon secretion and CB2 stimulation lowered insulin secretion.", href: doi("10.1007/s00125-007-0890-y") },
     izzo: { cite: "Izzo &amp; Sharkey (2010), Pharmacol Ther. Review: the endocannabinoid system is distributed throughout the gut (enteric nerves, lining and immune cells) and regulates motility, nausea, visceral sensation and inflammation.", href: doi("10.1016/j.pharmthera.2009.12.005") },
     wright: { cite: "Wright, Duncan &amp; Sharkey (2008), Br J Pharmacol. Review of CB2 receptors in the gastrointestinal tract: roles in regulating abnormal motility, intestinal inflammation and visceral sensitivity, alongside CB1.", href: doi("10.1038/sj.bjp.0707486") },
-    wastyk: { cite: "Wastyk et al. (2021), Cell. Seventeen-week randomized trial in healthy adults: a high-fermented-food diet increased gut microbiota diversity and decreased inflammatory markers.", href: doi("10.1016/j.cell.2021.06.019") },
     ofek: { cite: "Ofek et al. (2006), PNAS. Mice lacking CB2 show accelerated age-related bone loss; CB2 is expressed in the cells that form and resorb bone.", href: doi("10.1073/pnas.0504187103") },
     karsak: { cite: "Karsak et al. (2005), Hum Mol Genet. Variants in the CB2 gene (CNR2) were associated with postmenopausal osteoporosis in a human case-control study.", href: doi("10.1093/hmg/ddi370") },
     bab: { cite: "Bab &amp; Zimmer (2008), Br J Pharmacol. Review: bone cells make endocannabinoids and express CB2; CNR2 variants in women are associated with low bone mineral density.", href: doi("10.1038/sj.bjp.0707593") },
     howe: { cite: "Howe et al. (2011), Cochrane Database Syst Rev. Forty-three trials in postmenopausal women: exercise had a small but significant effect on bone density, strongest for resistance training (hip) and combined programs (spine).", href: doi("10.1002/14651858.CD000333.pub2") }
   };
   const EV = { human: "Human studies", tissue: "Human tissue &amp; lab", animal: "Animal studies", mixed: "Human + animal" };
-  const T = "Beyond cannabinoids";
+  const T = "Endocannabinoid tone";
   const DATA = {
     "brain": { type: "cb1", name: "Brain", sub: "Memory · Movement · Mood",
       desc: "Your brain holds more CB1 receptors than any other part of your body. They cluster in the regions that handle <em>memory, movement and thinking</em>. THC switches them on directly, which is where its lift comes from. CBD does not switch them on. In cell studies it turns their response down, one reason it brings no high.",
       ev: { level: "mixed", note: "Receptor maps come from human and animal brain tissue. The CBD finding is from cell studies." },
-      life: { tag: T, body: "Your body makes its own cannabinoids, and exercise raises them. In human studies a hard run did it, while an easy walk did not." },
+      life: { tag: T, body: "Exercise raises your body's own cannabinoids. In human studies a hard run did it, while an easy walk did not." },
       sources: ["herkenham", "matsuda", "laprairie", "raichlen"] },
     "retina": { type: "cb1", name: "Retina", sub: "The Eyes",
       desc: "Even your eyes carry cannabinoid receptors. CB1 shows up across the human retina, including the light-sensing cells, and in the structures that set the pressure inside the eye. One of the earliest clinical reports on cannabis, published in 1971, looked at its effect on eye pressure.",
       ev: { level: "tissue", note: "Receptor locations were mapped in donated human eyes. What they do there is still being worked out." },
-      life: { tag: T, body: "Like the rest of you, your eyes run on a daily clock. Daylight in the morning and real darkness at night help keep it on time." },
-      sources: ["straiker", "hepler"] },
+      life: { tag: T, body: "Your endocannabinoid levels keep a daily clock. In healthy adults, 2-AG ran nearly three times higher in the early afternoon than in mid-sleep, and short sleep distorted that rhythm." },
+      sources: ["straiker", "hepler", "hanlon15", "hanlon16"] },
     "heart": { type: "cb1", name: "Heart", sub: "Heart Rate · Dose",
       desc: "Your heart carries CB1 receptors, and it responds to THC. In human studies of THC on its own, heart rate rose by about 8 beats a minute on average, and the rise scaled with dose. Those studies left out THC combined with other cannabis compounds, so they don't speak directly to full-spectrum products. The same review points to research in which CBD dampened the rise THC causes. On its own, CBD left resting heart rate unchanged in a pooled analysis.",
       ev: { level: "human", note: "Pooled human trials of THC alone, for heart rate only. The CBD analysis draws mostly on animal studies." },
-      life: { tag: T, body: "Slow breathing, under ten breaths a minute, raises heart rate variability, a marker of a nervous system at rest." },
-      sources: ["sultan", "sultancbd", "galiegue", "zaccaro"] },
+      life: { tag: T, body: "In an observational study, a 4-day meditation retreat was followed by higher endocannabinoid levels, alongside lower anxiety and depression scores." },
+      sources: ["sultan", "sultancbd", "galiegue", "sadhasivam"] },
     "lung": { type: "cb1", name: "Lungs", sub: "Airways · Cough Reflex",
       desc: "The nerves in your airways carry CB1 receptors, and lung tissue makes its own anandamide. In rodent studies that anandamide calmed cough and airway spasm set off by an irritant. Under other conditions it tightened the airways instead, which may explain why cannabis opens the airways for some people and narrows them for others.",
       ev: { level: "animal", note: "Rodent studies. The human picture is mixed." },
-      life: { tag: T, body: "Slow, unhurried breathing has a calming effect of its own. Studies link it to more relaxation and less anxiety." },
-      sources: ["calignano", "galiegue", "zaccaro"] },
+      life: { tag: T, body: "Thirty minutes of choir singing raised anandamide by 42% in a small study of women around age 60. Mood improved too." },
+      sources: ["calignano", "galiegue", "stone"] },
     "spine": { type: "cb1", name: "Spinal Cord", sub: "The Pain Switchboard",
       desc: "Your brainstem and spinal cord work as a switchboard for pain. Cannabinoid receptors in the brainstem help activate a pathway that runs down to the spinal cord and turns pain signals <em>down</em> before they reach awareness. Opioids use the same route.",
       ev: { level: "animal", note: "Mapped in animal pain models. Human pain trials are a separate body of evidence." },
-      life: { tag: T, body: "Exercise brings its own pain relief, and this system may be part of the reason. A 50-minute run or ride activated it in a small human study." },
-      sources: ["palazzo", "sparling"] },
+      life: { tag: T, body: "PEA, a fatty acid amide your body makes as a close relative of anandamide, reduced chronic pain scores across 11 double-blind trials when taken as a supplement." },
+      sources: ["palazzo", "lang"] },
     "repro": { type: "cb1", name: "Reproductive System", sub: "Uterus · Ovaries · Your Cycle",
       desc: "Your uterus and ovaries carry these receptors, and your own cannabinoid levels <em>rise and fall with your cycle</em>. Anandamide peaks at ovulation and drops to its lowest in the luteal phase, tracking estradiol. In rodents, the response to cannabinoids also shifts with cycle phase. Whether that explains why CBD or THC can feel different across the month has not been tested in women.",
       ev: { level: "mixed", note: "Hormone and anandamide levels were measured in women. The response-by-phase findings are from rodents." },
@@ -1164,13 +1171,13 @@
     "skin-cb1": { type: "cb1", name: "Skin · CB1", sub: "Hair Follicles · Nerve Endings",
       desc: "Your skin runs its own complete version of this system. CB1 sits on the nerve fibers in your skin and inside hair follicles. In lab-grown human follicles, switching CB1 on slowed hair growth, which has researchers looking at CB1 blockers for hair loss.",
       ev: { level: "tissue", note: "Human skin samples and follicles grown in the lab, so real-world effects are unproven." },
-      life: { tag: T, body: "Your skin reflects your general health. Sleep and sun protection both show up there." },
-      sources: ["biro", "stander", "telek"] },
+      life: { tag: T, body: "PEA also works at the skin. In an uncontrolled study of 2,456 people with eczema, a cream containing it was followed by a 59% drop in symptom scores, itch included." },
+      sources: ["biro", "stander", "telek", "eberlein"] },
     "immune": { type: "cb2", name: "Immune System", sub: "Your Defense Network",
       desc: "CB2 is the receptor of your immune system. In human immune tissue it is 10 to 100 times more abundant than CB1, with B cells and natural killer cells carrying the most. In lab studies, activating CB2 dials inflammatory signals <em>down</em>. Think dimmer switch more than off switch.",
       ev: { level: "tissue", note: "Receptor counts come from human immune cells. Anti-inflammatory effects were shown in human blood cells and in mice." },
-      life: { tag: T, body: "Sleep shapes your immune system. In one study, sleeping the night after a vaccination produced a stronger, longer-lasting antibody response." },
-      sources: ["munro", "galiegue", "gertsch", "besedovsky"] },
+      life: { tag: T, body: "Compounds in echinacea (purple coneflower) bind and activate CB2, the first plant compounds outside cannabis shown to act this way." },
+      sources: ["munro", "galiegue", "gertsch", "gertsch06"] },
     "spleen": { type: "cb2", name: "Spleen", sub: "Immune Headquarters",
       desc: "Your spleen filters your blood and houses a large share of your immune cells. It is also where CB2 was first found, in 1993. In human tissue, CB2 is as abundant in the spleen as CB1 is in the brain.",
       ev: { level: "tissue", note: "Receptor levels were measured in human tissue. What CB2 does in the spleen day to day is less studied." },
@@ -1179,23 +1186,23 @@
     "liver": { type: "cb2", both: true, name: "Liver", sub: "Fat Metabolism · Scarring",
       desc: "Your liver shows the two receptors doing different jobs. In mice, CB1 in liver cells switches on fat production, and a high-fat diet turns that signal up. CB2 is absent from healthy human liver but appears in scarred tissue, where lab and mouse studies suggest it works to limit the scarring.",
       ev: { level: "mixed", note: "Human liver biopsies for CB2. The fat-production findings are from mice." },
-      life: { tag: T, body: "Going easy on alcohol is the most direct favor you can do your liver." },
-      sources: ["osei", "julien"] },
+      life: { tag: T, body: "Diet moves this system. In an 8-week trial, a Mediterranean diet lowered circulating anandamide and shifted related messengers in overweight adults, independent of weight change." },
+      sources: ["osei", "julien", "tagliamonte"] },
     "pancreas": { type: "cb2", both: true, name: "Pancreas", sub: "Blood Sugar · Insulin",
       desc: "The cells in your pancreas that manage blood sugar carry both receptors. In isolated human islets, switching on CB1 increased insulin and glucagon release, while CB2 lowered insulin release. This is early, lab-only research, and what it means for blood sugar in daily life is unknown.",
       ev: { level: "tissue", note: "Human islet cells studied outside the body." },
-      life: { tag: T, body: "Meals with protein and fiber lead to gentler blood sugar swings than refined carbs alone." },
-      sources: ["bermudez"] },
+      life: { tag: T, body: "Gut bacteria feed into it. In mice, the bacterium Akkermansia raised endocannabinoid levels in the gut and reversed diet-induced insulin resistance, and prebiotic fiber restored its numbers." },
+      sources: ["bermudez", "everard"] },
     "colon": { type: "cb2", both: true, name: "Gut", sub: "Motility · Nausea · The Gut–Brain Line",
       desc: "This system runs the length of your gut: in its nerve network, its lining and its immune cells. It helps regulate how food moves through, nausea, gut sensation and inflammation. Your gut's nerve network is in <em>constant conversation</em> with your brain, and this system works on that line. Most of what is known about treating gut problems this way still comes from animal models.",
       ev: { level: "mixed", note: "A review of anatomical and drug studies. Most treatment findings are preclinical." },
-      life: { tag: T, body: "In a 17-week human trial, a diet high in fermented foods increased gut microbe diversity and lowered markers of inflammation." },
-      sources: ["izzo", "wright", "wastyk"] },
+      life: { tag: T, body: "Probiotics can reach these receptors. In one study, oral Lactobacillus strains switched on cannabinoid receptors in the cells lining the gut and eased gut pain." },
+      sources: ["izzo", "wright", "rousseaux"] },
     "bones": { type: "cb2", name: "Bones", sub: "Density · Strength",
       desc: "Your <em>bones</em> have cannabinoid receptors, in the cells that build bone and the cells that break it down. Mice without CB2 lose bone faster as they age. In women, variants of the CB2 gene have been linked to low bone density and postmenopausal osteoporosis.",
       ev: { level: "mixed", note: "Mouse studies for the mechanism. Human genetic association studies for bone density." },
-      life: { tag: T, body: "Exercise helps protect bone after menopause. A review of 43 trials found a small but real benefit, clearest with strength training and mixed programs." },
-      sources: ["ofek", "karsak", "bab", "howe"] },
+      life: { tag: T, body: "Strength work does double duty. Three minutes of static strength exercise raised anandamide and 2-AG in young adults, and strength training shows the clearest bone benefit after menopause." },
+      sources: ["ofek", "karsak", "bab", "koltyn", "howe"] },
     "skin-cb2": { type: "cb2", name: "Skin · CB2", sub: "Oil Glands · Immune Cells",
       desc: "Your skin carries <em>both</em> receptors, arranged in complementary patterns. CB2 sits on the skin's immune cells and in its oil glands. In lab-grown human oil-gland cells, CB2 drove oil production, which is why researchers are studying it for acne and dry skin.",
       ev: { level: "tissue", note: "Human skin samples and cells grown in the lab." },
